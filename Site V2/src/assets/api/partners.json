@@ -1,0 +1,231 @@
+{
+	"records": [{
+		"id": "1",
+		"fields": {
+			"Name": "High Hopes Hammocks",
+			"About": "Family. Snowboarding. Michigan. His passion for snowboarding began at five years old — which quickly evolved into a love for the sport and racing. Jake has competed on Olympic stages and is currently on the US Snowboarding Team.",
+			"Attachments": [{
+				"id": "attAFrk6CRtunYWp2",
+				"url": "/assets/qt-cdn/partners/High%20Hopes%20Hammocks.png",
+				"filename": "Jake Vedder Pic.png",
+				"size": 452666,
+				"type": "image/png",
+				"thumbnails": {
+					"small": {
+						"url": "https://dl.airtable.com/6zZdtaTOTEG8wBzmNFW5_small_Jake%20Vedder%20Pic.png",
+						"width": 74,
+						"height": 36
+					},
+					"large": {
+						"url": "https://dl.airtable.com/9YhETfFRMiLUQEooKsMQ_large_Jake%20Vedder%20Pic.png",
+						"width": 1045,
+						"height": 512
+					},
+					"full": {
+						"url": "https://dl.airtable.com/9rHQHAggT7CNetIEDfSz_full_Jake%20Vedder%20Pic.png",
+						"width": 1070,
+						"height": 524
+					}
+				}
+			}],
+			"tagline": "Learn to Live",
+			"title": "CA Hammock Company",
+			"fb_link": "https://www.facebook.com/JakeVedderSBX/",
+			"ig_link": " https://www.instagram.com/jake_vedder/",
+			"tw_link": "https://twitter.com/jakevedder",
+			"side": ["right"],
+			"order": 1
+		},
+		"createdTime": "2018-04-18T09:00:24.000Z"
+	}, {
+		"id": "2",
+		"fields": {
+			"Name": "iHeart Media",
+			"About": "Family. Snowboarding. Michigan. His passion for snowboarding began at five years old — which quickly evolved into a love for the sport and racing. Jake has competed on Olympic stages and is currently on the US Snowboarding Team.",
+			"Attachments": [{
+				"id": "attAFrk6CRtunYWp2",
+				"url": "/assets/qt-cdn/partners/iHeart%20Media.png",
+				"filename": "Jake Vedder Pic.png",
+				"size": 452666,
+				"type": "image/png",
+				"thumbnails": {
+					"small": {
+						"url": "https://dl.airtable.com/6zZdtaTOTEG8wBzmNFW5_small_Jake%20Vedder%20Pic.png",
+						"width": 74,
+						"height": 36
+					},
+					"large": {
+						"url": "https://dl.airtable.com/9YhETfFRMiLUQEooKsMQ_large_Jake%20Vedder%20Pic.png",
+						"width": 1045,
+						"height": 512
+					},
+					"full": {
+						"url": "https://dl.airtable.com/9rHQHAggT7CNetIEDfSz_full_Jake%20Vedder%20Pic.png",
+						"width": 1070,
+						"height": 524
+					}
+				}
+			}],
+			"tagline": "Learn to Live",
+			"title": "Digital Marketing",
+			"fb_link": "https://www.facebook.com/JakeVedderSBX/",
+			"ig_link": " https://www.instagram.com/jake_vedder/",
+			"tw_link": "https://twitter.com/jakevedder",
+			"side": ["right"],
+			"order": 2
+		},
+		"createdTime": "2018-04-18T09:00:24.000Z"
+	}, {
+		"id": "3",
+		"fields": {
+			"Name": "PackYourBack",
+			"About": "Pack Your Back is a nonprofit organization that was started in a dorm room in Calkins Hall at Central Michigan University. A few students at CMU who decided that they wanted to be hands-on and be proactive in helping the younger generation succeed. With that, Pack Your Back was born.",
+			"Attachments": [{
+				"id": "attuOtOuzTCG9z8c9",
+				"url": "/assets/qt-cdn/partners/PackYourBack.png",
+				"filename": "backyourback.jpg",
+				"size": 149229,
+				"type": "image/jpeg",
+				"thumbnails": {
+					"small": {
+						"url": "https://dl.airtable.com/20nTmRIVTWypkQZXuE4r_small_backyourback.jpg",
+						"width": 74,
+						"height": 36
+					},
+					"large": {
+						"url": "https://dl.airtable.com/ACtGnqIzQAGV1s8aGRCr_large_backyourback.jpg",
+						"width": 1045,
+						"height": 512
+					},
+					"full": {
+						"url": "https://dl.airtable.com/N96O4pDHSTeWpPtAUiKS_full_backyourback.jpg",
+						"width": 1070,
+						"height": 524
+					}
+				}
+			}],
+			"tagline": "Learn to Give",
+			"title": "Non-Profit Organization",
+			"fb_link": "https://www.facebook.com/PackYourBack/",
+			"ig_link": " https://www.instagram.com/packyourbackmi/",
+			"tw_link": "https://twitter.com/PackYourBack",
+			"side": ["left"],
+			"order": 3
+		},
+		"createdTime": "2018-04-18T09:00:24.000Z"
+	}, {
+		"id": "5",
+		"fields": {
+			"Name": "TwoSigmas",
+			"About": "Family. Snowboarding. Michigan. His passion for snowboarding began at five years old — which quickly evolved into a love for the sport and racing. Jake has competed on Olympic stages and is currently on the US Snowboarding Team.",
+			"Attachments": [{
+				"id": "attAFrk6CRtunYWp2",
+				"url": "/assets/qt-cdn/partners/TwoSigmas.png",
+				"filename": "Jake Vedder Pic.png",
+				"size": 452666,
+				"type": "image/png",
+				"thumbnails": {
+					"small": {
+						"url": "https://dl.airtable.com/6zZdtaTOTEG8wBzmNFW5_small_Jake%20Vedder%20Pic.png",
+						"width": 74,
+						"height": 36
+					},
+					"large": {
+						"url": "https://dl.airtable.com/9YhETfFRMiLUQEooKsMQ_large_Jake%20Vedder%20Pic.png",
+						"width": 1045,
+						"height": 512
+					},
+					"full": {
+						"url": "https://dl.airtable.com/9rHQHAggT7CNetIEDfSz_full_Jake%20Vedder%20Pic.png",
+						"width": 1070,
+						"height": 524
+					}
+				}
+			}],
+			"tagline": "Learn to Live",
+			"title": "Education Organization",
+			"fb_link": "https://www.facebook.com/JakeVedderSBX/",
+			"ig_link": " https://www.instagram.com/jake_vedder/",
+			"tw_link": "https://twitter.com/jakevedder",
+			"side": ["right"],
+			"order": 5
+		},
+		"createdTime": "2018-04-18T09:00:24.000Z"
+	},{
+		"id": "6",
+		"fields": {
+			"Name": "Swift Gen",
+			"About": "Family. Snowboarding. Michigan. His passion for snowboarding began at five years old — which quickly evolved into a love for the sport and racing. Jake has competed on Olympic stages and is currently on the US Snowboarding Team.",
+			"Attachments": [{
+				"id": "attAFrk6CRtunYWp2",
+				"url": "/assets/qt-cdn/partners/Swift%20Gen.png",
+				"filename": "Jake Vedder Pic.png",
+				"size": 452666,
+				"type": "image/png",
+				"thumbnails": {
+					"small": {
+						"url": "https://dl.airtable.com/6zZdtaTOTEG8wBzmNFW5_small_Jake%20Vedder%20Pic.png",
+						"width": 74,
+						"height": 36
+					},
+					"large": {
+						"url": "https://dl.airtable.com/9YhETfFRMiLUQEooKsMQ_large_Jake%20Vedder%20Pic.png",
+						"width": 1045,
+						"height": 512
+					},
+					"full": {
+						"url": "https://dl.airtable.com/9rHQHAggT7CNetIEDfSz_full_Jake%20Vedder%20Pic.png",
+						"width": 1070,
+						"height": 524
+					}
+				}
+			}],
+			"tagline": "Learn to Live",
+			"title": "Influencer Marketing",
+			"fb_link": "https://www.facebook.com/JakeVedderSBX/",
+			"ig_link": " https://www.instagram.com/jake_vedder/",
+			"tw_link": "https://twitter.com/jakevedder",
+			"side": ["right"],
+			"order": 6
+		},
+		"createdTime": "2018-04-18T09:00:24.000Z"
+	},{
+		"id": "7",
+		"fields": {
+			"Name": "SQRD Social",
+			"About": "Family. Snowboarding. Michigan. His passion for snowboarding began at five years old — which quickly evolved into a love for the sport and racing. Jake has competed on Olympic stages and is currently on the US Snowboarding Team.",
+			"Attachments": [{
+				"id": "attAFrk6CRtunYWp2",
+				"url": "/assets/qt-cdn/partners/SQRD%20Social.png",
+				"filename": "Jake Vedder Pic.png",
+				"size": 452666,
+				"type": "image/png",
+				"thumbnails": {
+					"small": {
+						"url": "https://dl.airtable.com/6zZdtaTOTEG8wBzmNFW5_small_Jake%20Vedder%20Pic.png",
+						"width": 74,
+						"height": 36
+					},
+					"large": {
+						"url": "https://dl.airtable.com/9YhETfFRMiLUQEooKsMQ_large_Jake%20Vedder%20Pic.png",
+						"width": 1045,
+						"height": 512
+					},
+					"full": {
+						"url": "https://dl.airtable.com/9rHQHAggT7CNetIEDfSz_full_Jake%20Vedder%20Pic.png",
+						"width": 1070,
+						"height": 524
+					}
+				}
+			}],
+			"tagline": "Learn to Live",
+			"title": "Social Media Marketing",
+			"fb_link": "https://www.facebook.com/JakeVedderSBX/",
+			"ig_link": " https://www.instagram.com/jake_vedder/",
+			"tw_link": "https://twitter.com/jakevedder",
+			"side": ["right"],
+			"order": 7
+		},
+		"createdTime": "2018-04-18T09:00:24.000Z"
+	}]
+}

@@ -1,0 +1,30 @@
+<script>
+
+if(!window.indexedDB) {
+  alert("indexedDB is not supported in this browser.")
+}
+
+// Opens the database.
+// "If you're updating the database, you change the version
+// number"
+let request = window.indexedDB.open("EmailDatabase", 1);
+
+let db, tx, store, index;
+
+request.onupgradeneeded = function(e) {
+  let db = request.result;
+  let store = db.createObjectStore("EmailStore", {
+      keyPath: ""
+    }
+  );
+}
+
+request.onerror = function(evt) {
+  console.log("There was an error: " + evt.target.errorCode);
+}
+
+request.onsuccess = function(evt) {
+  db = request.result;
+}
+
+</script>

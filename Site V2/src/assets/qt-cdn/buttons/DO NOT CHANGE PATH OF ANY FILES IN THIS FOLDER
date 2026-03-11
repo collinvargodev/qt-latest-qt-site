@@ -1,0 +1,6 @@
+The downloadwhite.svg file is referenced from QuickTutor marketing emails.
+It loads the image in from the website.
+
+If you need to change the name/directory of these files, go through
+all the QuickTutor marketing emails on Sendgrid and modify any of them
+that are getting their images via the website.

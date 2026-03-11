@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="100px" height="100px" viewBox="0 0 100 100" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 49.3 (51167) - http://www.bohemiancoding.com/sketch -->
+    <title>Simplicity</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <polygon id="path-1" points="0.0002 0.208 98.78 0.208 98.78 98.9877 0.0002 98.9877"></polygon>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#D6F2FD" offset="0%"></stop>
+            <stop stop-color="#ADE1F9" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="88.9190306%" id="linearGradient-4">
+            <stop stop-color="#5C5387" offset="0%"></stop>
+            <stop stop-color="#2F294F" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#25E1D2" offset="0%"></stop>
+            <stop stop-color="#10BFA6" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="-24.0038609%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#5C5387" offset="0%"></stop>
+            <stop stop-color="#2F294F" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-7">
+            <stop stop-color="#08CFFF" offset="0%"></stop>
+            <stop stop-color="#03A2FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-8">
+            <stop stop-color="#CE1EDB" offset="0%"></stop>
+            <stop stop-color="#A00DB5" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-9">
+            <stop stop-color="#61ECE7" offset="0%"></stop>
+            <stop stop-color="#32D4CA" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="-16.4504898%" x2="50%" y2="100%" id="linearGradient-10">
+            <stop stop-color="#25E1D2" offset="0%"></stop>
+            <stop stop-color="#10BFA6" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Simplicity" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Page-1" transform="translate(1.000000, 0.000000)">
+            <g id="Group-3" transform="translate(0.000000, 0.792300)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <g id="Clip-2"></g>
+                <path d="M0.0002,49.5977 C0.0002,76.8757 22.1122,98.9877 49.3902,98.9877 C76.6672,98.9877 98.7802,76.8757 98.7802,49.5977 C98.7802,22.3207 76.6672,0.2077 49.3902,0.2077 C22.1122,0.2077 0.0002,22.3207 0.0002,49.5977" id="Fill-1" fill="url(#linearGradient-3)" mask="url(#mask-2)"></path>
+            </g>
+            <polygon id="Fill-4" fill="#2F294F" points="45.39 55.0773 69.89 55.0773 69.89 27.0773 45.39 27.0773"></polygon>
+            <path d="M61.3896,47.0775 L61.3896,57.2685702 C61.3896,60.4772299 58.9876,63.0775 56.0236,63.0775 L54.7566,63.0775 C51.7936,63.0775 49.3896,60.4772299 49.3896,57.2685702 L49.3896,47.0775 L48.3898,47.0775 C44.5248,47.0775 41.3898,43.9435 41.3898,40.0775 L41.3898,27.0775 L61.3898,27.0775 L61.3898,47.0775 Z" id="Combined-Shape" fill="#FFFFFF"></path>
+            <path d="M69.8898,28.5775 L37.3898,28.5775 L37.3898,27.4945 C37.3898,20.3605 43.1728,14.5775 50.3068,14.5775 L59.3228,14.5775 C65.1588,14.5775 69.8898,19.3085 69.8898,25.1455 L69.8898,28.5775 Z" id="Fill-8" fill="url(#linearGradient-4)"></path>
+            <path d="M63.8898,37.5775 L63.4518,37.5775 C59.2758,37.5775 55.8898,34.1925 55.8898,30.0165 L55.8898,27.0775 L63.8898,27.0775 L63.8898,37.5775 Z" id="Fill-9" fill="#2F294F"></path>
+            <path d="M57.3898,34.5467 L57.2468,34.5467 C55.8928,34.5467 54.7948,33.4487 54.7948,32.0937 L54.7948,28.0777 L57.3898,28.0777 L57.3898,34.5467 Z" id="Fill-10" fill="#2F294F"></path>
+            <path d="M61.3898,40.141 L57.3898,40.141 L57.3898,33.141 C57.3898,32.036 58.2858,31.141 59.3898,31.141 C60.4938,31.141 61.3898,32.036 61.3898,33.141 L61.3898,40.141 Z" id="Fill-11" fill="#FFFFFF"></path>
+            <path d="M27.3058,96.6825 L26.4358,96.6825 C20.3608,96.6825 15.4358,91.7575 15.4358,85.6825 L15.4358,68.1305 L27.3058,68.1305 L27.3058,96.6825 Z" id="Fill-12" fill="url(#linearGradient-5)"></path>
+            <path d="M25.1027,64.4012 L19.4397,64.4012 C18.3347,64.4012 17.4397,63.5052 17.4397,62.4012 L17.4397,47.7032 C17.4397,46.5982 18.3347,45.7032 19.4397,45.7032 L25.1027,45.7032 C26.2067,45.7032 27.1027,46.5982 27.1027,47.7032 L27.1027,62.4012 C27.1027,63.5052 26.2067,64.4012 25.1027,64.4012" id="Fill-13" fill="url(#linearGradient-6)"></path>
+            <path d="M19.6837,54.6707 C17.3367,54.6707 15.4357,56.5727 15.4357,58.9187 L15.4357,68.1297 L23.9287,68.1297 L23.9287,64.4007 L25.0337,64.4007 C26.6907,64.4007 28.0337,63.0577 28.0337,61.4007 L28.0337,54.6707 L19.6837,54.6707 Z" id="Fill-14" fill="#FFFFFF"></path>
+            <polygon id="Fill-15" fill="#32D4CA" points="27.306 96.6823 37.079 96.6823 37.079 90.9323 27.306 90.9323"></polygon>
+            <polygon id="Fill-16" fill="#9F0DB5" points="49.39 67.8633 61.39 67.8633 61.39 66.1303 49.39 66.1303"></polygon>
+            <polygon id="Fill-17" fill="#9F0DB5" points="49.39 73.8323 61.39 73.8323 61.39 72.0983 49.39 72.0983"></polygon>
+            <polygon id="Fill-18" fill="#9F0DB5" points="49.39 79.8003 61.39 79.8003 61.39 78.0673 49.39 78.0673"></polygon>
+            <polygon id="Fill-19" fill="#9F0DB5" points="49.39 85.7693 61.39 85.7693 61.39 84.0363 49.39 84.0363"></polygon>
+            <polygon id="Fill-20" fill="#9F0DB5" points="49.39 91.7373 61.39 91.7373 61.39 90.0033 49.39 90.0033"></polygon>
+            <polygon id="Fill-21" fill="#9F0DB5" points="49.39 97.7063 61.39 97.7063 61.39 95.9733 49.39 95.9733"></polygon>
+            <path d="M20.043642,40.1248939 L20.6883,42.7974 L16.9902599,40.5022263 L13.9503,40.8779 L13.9503,29.7669 L35.7583,30.8319 L35.7583,38.1829 L20.043642,40.1248939 Z" id="Combined-Shape" fill="url(#linearGradient-7)"></path>
+            <polygon id="Fill-24" fill="#FFFFFF" points="16.277 33.6503 34.044 33.6503 34.044 32.4653 16.277 32.4653"></polygon>
+            <polygon id="Fill-25" fill="#FFFFFF" points="16.459 36.5063 27.941 36.5063 27.941 35.3223 16.459 35.3223"></polygon>
+            <path d="M22.8353759,30.9077968 L19.0738,34.1714 L19.3587042,30.5116847 L2.5509,28.5967 L2.5509,16.8507 L27.3459,17.4937 L27.3459,31.4217 L22.8353759,30.9077968 Z" id="Combined-Shape" fill="url(#linearGradient-8)"></path>
+            <polygon id="Fill-28" fill="#FFFFFF" points="5.02 21.8053 25.108 21.8053 25.108 20.3443 5.02 20.3443"></polygon>
+            <polygon id="Fill-29" fill="#FFFFFF" points="5.337 25.3313 18.319 25.3313 18.319 23.8703 5.337 23.8703"></polygon>
+            <path d="M20.5392,17.618 C20.5392,20.916 23.2122,23.589 26.5102,23.589 C29.8082,23.589 32.4802,20.916 32.4802,17.618 C32.4802,14.321 29.8082,11.647 26.5102,11.647 C23.2122,11.647 20.5392,14.321 20.5392,17.618" id="Fill-30" fill="url(#linearGradient-9)"></path>
+            <path d="M25.4377,20.0994 C25.4267,20.0994 25.4167,20.0994 25.4047,20.0984 C25.2677,20.0894 25.1397,20.0234 25.0517,19.9174 L23.2347,17.7154 L24.0057,17.0784 L25.4857,18.8714 L29.3527,15.2714 L30.0347,16.0024 L25.7787,19.9654 C25.6857,20.0514 25.5637,20.0994 25.4377,20.0994" id="Fill-31" fill="#FFFFFF"></path>
+            <path d="M15.4357,59.4525 L17.4397,59.4525 L17.4397,50.3895 L17.4357,51.3895 C16.3317,51.3895 15.4357,52.2855 15.4357,53.3905 L15.4357,59.4525 Z" id="Fill-32" fill="#FFFFFF"></path>
+            <path d="M85.0929,84.4979 L85.0929,70.9659 C85.0929,62.1909 77.9799,55.0779 69.2039,55.0779 L65.3899,55.0779 L65.3899,97.1159 C72.9539,94.5259 79.6869,90.1549 85.0929,84.4979" id="Fill-33" fill="url(#linearGradient-9)"></path>
+            <path d="M61.3898,98.2791 C62.7478,97.9401 64.0788,97.5381 65.3898,97.0901 L65.3898,55.0521 L61.3898,55.0521 L61.3898,98.2791 Z" id="Fill-34" fill="url(#linearGradient-5)"></path>
+            <path d="M45.3898,55.0897 L45.3898,99.6167 C46.7108,99.7227 48.0418,99.7927 49.3898,99.7927 L49.3898,55.0897 L45.3898,55.0897 Z" id="Fill-35" fill="url(#linearGradient-10)"></path>
+            <path d="M27.3058,70.9779 L27.3058,91.3629 C32.4098,95.1509 38.2788,97.9569 44.6248,99.5589 C44.8788,99.5829 45.1358,99.5969 45.3898,99.6169 L45.3898,55.0889 L43.1948,55.0889 C34.4188,55.0889 27.3058,62.2029 27.3058,70.9779" id="Fill-36" fill="url(#linearGradient-9)"></path>
+        </g>
+    </g>
+</svg>

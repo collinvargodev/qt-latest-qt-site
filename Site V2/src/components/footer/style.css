@@ -1,0 +1,19 @@
+.font-nick > *{
+	font-family: 'Lato', sans-serif;
+}
+
+.footer_nick_content {
+	display: flex;
+	justify-content: center;
+	margin-bottom: 15px;
+}
+
+.heartColor{
+  color: #6462c9;
+}
+
+@media (max-width: 1200px) and (min-width: 0px) {
+	.footer_nick_content {
+		display: block;
+	}
+}

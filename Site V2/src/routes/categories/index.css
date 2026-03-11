@@ -1,0 +1,100 @@
+.categoryTheFoldSection {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: right;
+  padding: 2vh 11vw;
+  min-height: 300px;
+  transition: 0.5s;
+}
+
+.scrolled .categoryTheFoldSection,
+.categoryTheFoldSection.scrolled {
+  min-height: 180px;
+  transition: 0.5s;
+}
+
+.categoryTheFoldSection {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+.category-logo {
+  position: absolute;
+  top: 35px;
+  left: 40px;
+  width: 180px;
+  height: auto;
+}
+
+@media (max-width: 575px) {
+  .categoryTheFoldSection {
+    min-height: 170px;
+  }
+
+  .scrolled .categoryTheFoldSection,
+  .categoryTheFoldSection.scrolled {
+    min-height: 90px;
+    transition: 0.5s;
+  }
+}
+  
+.learnBackground {
+  background-image: url("../../assets/qt-cdn/backgrounds/learner-background.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  opacity: 0.8;
+}
+
+.languageBackground {
+  background-image: url("../../assets/qt-cdn/backgrounds/language-background.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+.artBackground {
+  background-image: url("../../assets/qt-cdn/backgrounds/art@2x.png");
+}
+
+.healthBackground {
+  background-image: url("../../assets/qt-cdn/backgrounds/Health@2x.png");
+}
+
+.lifeBackground {
+  background-image: url("../../assets/qt-cdn/backgrounds/Lifestyle@2x.png");
+}
+
+.sportsBackground {
+  background-image: url("../../assets/qt-cdn/backgrounds/Sport@2x.jpg");
+}
+
+.outdoorBackground {
+  background-image: url("../../assets/qt-cdn/backgrounds/Outdoors@2x.png");
+}
+
+.remedialBackground {
+  background-image: url("../../assets/qt-cdn/backgrounds/Remedial@2x.png");
+}
+
+.autoBackground {
+  background-image: url("../../assets/qt-cdn/backgrounds/Auto@2x.png");
+}
+
+.tradesBackground {
+  background-image: url("../../assets/qt-cdn/backgrounds/Trades@2x.png");
+}
+
+.technologyBackground {
+  background-image: url("../../assets/qt-cdn/backgrounds/Tech@2x.png");
+}
+
+.academicBackground {
+  background-image: url("../../assets/qt-cdn/backgrounds/Academics@2x.jpg");
+}
+
+.businessBackground {
+  background-image: url("../../assets/qt-cdn/backgrounds/Business@2x.png");
+}

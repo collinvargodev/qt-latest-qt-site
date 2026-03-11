@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="100px" height="100px" viewBox="0 0 100 100" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 49.3 (51167) - http://www.bohemiancoding.com/sketch -->
+    <title>learn-instantly-main-page@2x</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <polygon id="path-1" points="0.0001 0.22 98.78 0.22 98.78 98.9997 0.0001 98.9997"></polygon>
+        <linearGradient x1="50%" y1="-30.2043238%" x2="50%" y2="81.6933551%" id="linearGradient-3">
+            <stop stop-color="#D6F2FD" offset="0%"></stop>
+            <stop stop-color="#ADE1F9" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="-29.1124618%" x2="50%" y2="74.4705076%" id="linearGradient-4">
+            <stop stop-color="#61ECE7" offset="0%"></stop>
+            <stop stop-color="#32D4CA" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="106.61822%" y1="100%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#25E1D2" offset="0%"></stop>
+            <stop stop-color="#10BFA6" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="137.640386%" y1="100%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#25E1D2" offset="0%"></stop>
+            <stop stop-color="#10BFA6" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-7">
+            <stop stop-color="#08CFFF" offset="0%"></stop>
+            <stop stop-color="#03A2FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-8">
+            <stop stop-color="#CE1EDB" offset="0%"></stop>
+            <stop stop-color="#A00DB5" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="learn-instantly-main-page" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Page-1" transform="translate(1.000000, 0.000000)">
+            <g id="Group-3" transform="translate(0.000000, 0.780300)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <g id="Clip-2"></g>
+                <path d="M0.0001,49.6097 C0.0001,76.8877 22.1121,98.9997 49.3901,98.9997 C76.6671,98.9997 98.7801,76.8877 98.7801,49.6097 C98.7801,22.3327 76.6671,0.2197 49.3901,0.2197 C22.1121,0.2197 0.0001,22.3327 0.0001,49.6097" id="Fill-1" fill="url(#linearGradient-3)" mask="url(#mask-2)"></path>
+            </g>
+            <path d="M74.6398,29.7669 L22.1398,29.7669 L22.1398,25.5999 C22.1398,22.2859 24.8268,19.5999 28.1398,19.5999 L68.6398,19.5999 C71.9538,19.5999 74.6398,22.2859 74.6398,25.5999 L74.6398,29.7669 Z" id="Fill-4" fill="#2F294F"></path>
+            <path d="M22.1397,91.5789 C29.9517,96.7569 39.3167,99.7799 49.3897,99.7799 C58.6187,99.7799 67.2497,97.2429 74.6397,92.8369 L74.6397,29.6629 L22.1397,29.6629 L22.1397,91.5789 Z" id="Fill-6" fill="url(#linearGradient-4)"></path>
+            <polygon id="Fill-8" fill="#FFFFFF" points="27.384 55.4813 47.792 55.4813 47.792 52.4603 27.384 52.4603"></polygon>
+            <polygon id="Fill-10" fill="url(#linearGradient-5)" points="27.384 66.6263 53.247 66.6263 53.247 63.6053 27.384 63.6053"></polygon>
+            <polygon id="Fill-11" fill="url(#linearGradient-6)" points="27.384 73.2223 53.247 73.2223 53.247 70.2013 27.384 70.2013"></polygon>
+            <polygon id="Fill-12" fill="#10BFA6" points="27.384 79.8173 43.801 79.8173 43.801 76.7963 27.384 76.7963"></polygon>
+            <path d="M69.8126,53.0374 C69.8126,57.6114 66.1046,61.3204 61.5306,61.3204 C56.9556,61.3204 53.2476,57.6114 53.2476,53.0374 C53.2476,48.4634 56.9556,44.7554 61.5306,44.7554 C66.1046,44.7554 69.8126,48.4634 69.8126,53.0374" id="Fill-13" fill="url(#linearGradient-7)"></path>
+            <path d="M37.5509,45.1473 L37.5509,47.0243 C38.2379,46.8843 38.5879,46.4783 38.5879,46.0433 C38.5879,45.5813 38.1539,45.3433 37.5509,45.1473 Z M36.2209,42.6403 L36.2209,40.9313 C35.5899,41.0153 35.2399,41.3653 35.2399,41.8413 C35.2399,42.2483 35.6319,42.4723 36.2209,42.6403 Z M36.2209,48.7893 C34.7499,48.6633 33.6709,48.1033 32.9149,47.3323 L33.9929,45.8193 C34.5119,46.3663 35.2679,46.8563 36.2209,47.0243 L36.2209,44.8113 C34.7779,44.4473 33.2089,43.9153 33.2089,42.0093 C33.2089,40.5953 34.3289,39.3903 36.2209,39.1943 L36.2209,37.8913 L37.5509,37.8913 L37.5509,39.2223 C38.6859,39.3483 39.6389,39.7823 40.3949,40.4683 L39.2879,41.9253 C38.7839,41.4633 38.1819,41.1693 37.5509,41.0153 L37.5509,42.9903 C38.9939,43.3543 40.6049,43.9153 40.6049,45.8193 C40.6049,47.3743 39.5969,48.5653 37.5509,48.7753 L37.5509,50.0503 L36.2209,50.0503 L36.2209,48.7893 Z" id="Fill-14" fill="#FFFFFF"></path>
+            <path d="M83.1964,70.0204 L65.5304,67.1114 L65.5304,48.4054 L61.2724,48.4054 C58.9214,48.4054 57.0144,50.3114 57.0144,52.6624 L57.0144,65.7094 L57.0144,76.8254 L57.0104,76.8234 L52.9474,81.7054 C51.2684,83.7224 50.8584,86.5084 51.8864,88.9234 L56.3124,99.3244 C56.5484,99.2914 56.7814,99.2514 57.0144,99.2144 L57.0144,99.2974 C69.1734,97.4134 79.8624,91.0944 87.3834,82.0474 L87.3834,74.9544 C87.3834,72.5064 85.6124,70.4184 83.1964,70.0204" id="Fill-15" fill="#FFFFFF"></path>
+            <path d="M27.7618363,36.2073288 L28.5909,39.6457 L23.8333562,36.6928225 L19.922,37.1762 L19.922,22.8822 L47.976,24.2532 L47.976,33.7092 L27.7618363,36.2073288 Z" id="Combined-Shape" fill="url(#linearGradient-7)"></path>
+            <polygon id="Fill-18" fill="#FFFFFF" points="22.917 27.8773 45.772 27.8773 45.772 26.3543 22.917 26.3543"></polygon>
+            <polygon id="Fill-19" fill="#FFFFFF" points="23.15 31.5533 37.922 31.5533 37.922 30.0293 23.15 30.0293"></polygon>
+            <path d="M35.3529031,25.3503235 L30.514,29.5479 L30.879768,24.8405465 L9.2594,22.3766 L9.2594,7.2666 L41.1554,8.0936 L41.1554,26.0116 L35.3529031,25.3503235 Z" id="Combined-Shape" fill="url(#linearGradient-8)"></path>
+            <polygon id="Fill-22" fill="#FFFFFF" points="12.435 13.6413 38.276 13.6413 38.276 11.7613 12.435 11.7613"></polygon>
+            <polygon id="Fill-23" fill="#FFFFFF" points="12.842 18.1753 29.544 18.1753 29.544 16.2953 12.842 16.2953"></polygon>
+            <polygon id="Fill-24" fill="#FFFFFF" points="66.796 45.0233 87.003 45.0233 87.003 24.8153 66.796 24.8153"></polygon>
+            <polygon id="Fill-25" fill="url(#linearGradient-7)" points="68.649 27.4273 70.379 27.4273 70.379 23.1873 68.649 23.1873"></polygon>
+            <polygon id="Fill-26" fill="url(#linearGradient-7)" points="83.616 27.4273 85.346 27.4273 85.346 23.1873 83.616 23.1873"></polygon>
+            <polygon id="Fill-27" fill="#ADE1F9" points="68.804 32.7043 71.69 32.7043 71.69 29.8183 68.804 29.8183"></polygon>
+            <polygon id="Fill-28" fill="#ADE1F9" points="73.26 32.7043 76.146 32.7043 76.146 29.8183 73.26 29.8183"></polygon>
+            <polygon id="Fill-29" fill="#ADE1F9" points="77.716 32.7043 80.602 32.7043 80.602 29.8183 77.716 29.8183"></polygon>
+            <polygon id="Fill-30" fill="#ADE1F9" points="82.172 32.7043 85.058 32.7043 85.058 29.8183 82.172 29.8183"></polygon>
+            <polygon id="Fill-31" fill="#ADE1F9" points="68.804 37.8063 71.69 37.8063 71.69 34.9203 68.804 34.9203"></polygon>
+            <polygon id="Fill-32" fill="#ADE1F9" points="73.26 37.8063 76.146 37.8063 76.146 34.9203 73.26 34.9203"></polygon>
+            <polygon id="Fill-33" fill="#ADE1F9" points="77.716 37.8063 80.602 37.8063 80.602 34.9203 77.716 34.9203"></polygon>
+            <polygon id="Fill-34" fill="#ADE1F9" points="82.172 37.8063 85.058 37.8063 85.058 34.9203 82.172 34.9203"></polygon>
+            <polygon id="Fill-35" fill="#ADE1F9" points="68.804 42.9073 71.69 42.9073 71.69 40.0213 68.804 40.0213"></polygon>
+            <polygon id="Fill-36" fill="#ADE1F9" points="73.26 42.9073 76.146 42.9073 76.146 40.0213 73.26 40.0213"></polygon>
+            <polygon id="Fill-37" fill="#ADE1F9" points="77.716 42.9073 80.602 42.9073 80.602 40.0213 77.716 40.0213"></polygon>
+            <polygon id="Fill-38" fill="#ADE1F9" points="82.172 42.9073 85.058 42.9073 85.058 40.0213 82.172 40.0213"></polygon>
+        </g>
+    </g>
+</svg>

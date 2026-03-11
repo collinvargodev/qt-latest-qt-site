@@ -1,0 +1,40 @@
+[debug] [2020-02-13T21:00:14.325Z] ----------------------------------------------------------------------
+[debug] [2020-02-13T21:00:14.328Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\HOME\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js serve
+[debug] [2020-02-13T21:00:14.328Z] CLI Version:   7.12.1
+[debug] [2020-02-13T21:00:14.328Z] Platform:      win32
+[debug] [2020-02-13T21:00:14.328Z] Node Version:  v8.17.0
+[debug] [2020-02-13T21:00:14.328Z] Time:          Thu Feb 13 2020 16:00:14 GMT-0500 (Eastern Standard Time)
+[debug] [2020-02-13T21:00:14.328Z] ----------------------------------------------------------------------
+[debug] [2020-02-13T21:00:14.328Z] 
+[debug] [2020-02-13T21:00:14.337Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2020-02-13T21:00:14.338Z] > authorizing via signed-in user
+[debug] [2020-02-13T21:00:14.338Z] [iam] checking project quicktutor-3c23b for permissions ["firebase.projects.get"]
+[debug] [2020-02-13T21:00:14.340Z] >>> HTTP REQUEST POST https://cloudresourcemanager.googleapis.com/v1/projects/quicktutor-3c23b:testIamPermissions  
+
+[debug] [2020-02-13T21:00:15.614Z] <<< HTTP RESPONSE 200
+[debug] [2020-02-13T21:00:15.615Z] >>> HTTP REQUEST GET https://firebase.googleapis.com/v1beta1/projects/quicktutor-3c23b  
+ 
+[debug] [2020-02-13T21:00:16.743Z] <<< HTTP RESPONSE 200
+[info] 
+[info] === Serving from 'E:\WORK\2020\2\qt-site'...
+[info] 
+[debug] [2020-02-13T21:00:16.759Z] >>> HTTP REQUEST GET https://firebase.googleapis.com/v1beta1/projects/quicktutor-3c23b/webApps/-/config  
+ 
+[debug] [2020-02-13T21:00:17.606Z] <<< HTTP RESPONSE 200
+[info] i  hosting: Serving hosting files from: build
+[info] +  hosting: Local server: http://localhost:5000
+[info] +  functions: Using node@8 from host.
+[info] +  functions: Emulator started at http://localhost:5001
+[info] i  functions: Watching "E:\WORK\2020\2\qt-site\functions" for Cloud Functions...
+[debug] [2020-02-13T21:00:19.351Z] [worker-pool] addWorker(~diagnostic~)
+[debug] [2020-02-13T21:00:19.351Z] [worker-pool] Adding worker with key ~diagnostic~, total=1
+[debug] [2020-02-13T21:00:19.352Z] [worker-pool] submitWork(triggerId=)
+[debug] [2020-02-13T21:00:19.353Z] [worker-~diagnostic~-c9de402f-ee07-4f9a-a204-afe1c2f504cd]: Assigning socketPath: \\?\pipe\E:\WORK\2020\2\qt-site\functions\17020
+[debug] [2020-02-13T21:00:19.354Z] [worker-~diagnostic~-c9de402f-ee07-4f9a-a204-afe1c2f504cd]: BUSY
+[debug] [2020-02-13T21:00:19.980Z] [runtime-status] [17020] Functions runtime initialized. {"cwd":"E:\\WORK\\2020\\2\\qt-site\\functions","node_version":"8.17.0"}
+[debug] [2020-02-13T21:00:19.981Z] [runtime-status] [17020] Disabled runtime features: {"functions_config_helper":true,"network_filtering":true,"timeout":true,"memory_limiting":true,"admin_stubs":true,"pubsub_emulator":true}
+[debug] [2020-02-13T21:00:19.984Z] [runtime-status] [17020] Resolved module firebase-admin {"declared":true,"installed":true,"version":"6.0.0","resolution":"E:\\WORK\\2020\\2\\qt-site\\functions\\node_modules\\firebase-admin\\lib\\index.js"}
+[warn] !  The Cloud Functions emulator requires the module "firebase-admin" to be version >8.0.0 so your version is too old. You can probably fix this by running "npm install firebase-admin@latest" in your functions directory.
+[info] i  functions: Your functions could not be parsed due to an issue with your node_modules (see above)
+[debug] [2020-02-13T21:00:20.213Z] [worker-~diagnostic~-c9de402f-ee07-4f9a-a204-afe1c2f504cd]: exited
+[debug] [2020-02-13T21:00:20.213Z] [worker-~diagnostic~-c9de402f-ee07-4f9a-a204-afe1c2f504cd]: FINISHED

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="13px" height="7px" viewBox="0 0 13 7" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.2 (67145) - http://www.bohemiancoding.com/sketch -->
+    <title>Drop down</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <path d="M9.83598471,6.06190709 C10.0813153,6.30116596 10.0823095,6.69791168 9.83977221,6.93492442 L4.02793491,12.8135661 C3.79128461,13.0618385 3.39953953,13.0618385 3.1559021,12.8153977 C2.91971252,12.5770472 2.92067312,12.1786005 3.15792492,11.9302591 L8.05169202,6.98954638 L8.50655492,6.4999804 L8.0553287,6.01405004 L3.1559021,1.05821326 C2.92027285,0.820428216 2.92027285,0.422947595 3.15579418,0.184716335 C3.39926256,-0.0615534045 3.7898287,-0.0618403113 4.02700301,0.185465137 L9.83598471,6.06190709 Z" id="path-1"></path>
+    </defs>
+    <g id="🖥-Website" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Artboard" transform="translate(-454.000000, -472.000000)">
+            <g id="Drop-down" transform="translate(454.000000, 469.000000)">
+                <rect id="Background" fill-rule="nonzero" x="0" y="0" width="13" height="13"></rect>
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <use id="Shape" fill="#6462c9" fill-rule="nonzero" transform="translate(6.500000, 6.500000) rotate(90.000000) translate(-6.500000, -6.500000) " xlink:href="#path-1"></use>
+            </g>
+        </g>
+    </g>
+</svg>

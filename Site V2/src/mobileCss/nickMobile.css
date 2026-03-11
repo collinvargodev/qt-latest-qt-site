@@ -1,0 +1,2293 @@
+@media (min-width: 1200px) {
+    .leadership {
+        padding: 0;
+    }
+    .teamlist-selector {
+        grid-gap: 30px;
+    }
+    .member {
+        padding: 0;
+    }
+    .grid-section h3:first-child,
+    .leadership__exec h3:first-child {
+        padding-left: 0;
+        padding-right: 0;
+    }
+    .sidemenu .sidemenu-content {
+        margin-top: 0px;
+    }
+    .android-page .signup-email-box {
+        width: 640px;
+    }
+    .android-page .signup-email-box {
+        width: 600px;
+    }
+}
+
+@media (min-width: 0px) and (max-width: 1640px) {
+    .banner__left img {
+        margin-left: 140px;
+    }
+    .banner-text {
+        margin-left: 140px;
+    }
+}
+
+@media (min-width: 0px) and (max-width: 1440px) {
+    .banner__left img {
+        margin-left: 100px;
+    }
+    .banner-text {
+        margin-left: 100px;
+    }
+}
+
+@media (min-width: 0px) and (max-width: 1199px) {
+    .faq-divider {
+        padding: 0 40px;
+    }
+    div.footer-section-container-nick {
+        justify-content: center;
+        width: 100%;
+        margin-right: 0;
+    }
+    div.footer-section-container-nick.flex-nick>div:nth-child(3) {
+        margin-right: 0 !important;
+    }
+    .social-media-nick {
+        margin-top: 50px;
+        width: 100%;
+        text-align: center;
+    }
+    .partner-social-media-nick {
+        margin: 25px auto auto;
+    }
+    .copyright-text {
+        position: relative;
+    }
+    .testimonial-content .testimonial {
+        max-width: 560px;
+        margin: auto 10px;
+    }
+    /* .testimonial-content .slick-initialized .slick-slide.slick-active,
+	.testimonial-content .slick-initialized .slick-slide {
+		width: 100% !important;
+	} */
+    .testimonial-content .slick-slide {
+        text-align: center;
+    }
+    /* .testimonial-content .swipe-item { max-width: 600px; margin: auto; } */
+    .footer-nick {
+        flex-direction: column;
+    }
+    .jobs .patner-content {
+        padding: 40px;
+    }
+    .whyqt-desc-section {
+        margin-right: 30px;
+    }
+    .whyqt-desc-section.right {
+        margin-left: 30px;
+        margin-right: 0;
+    }
+    .banner__left img {
+        width: 320px;
+    }
+    .banner-text {
+        font-size: 36px;
+    }
+    .h1-nick {
+        font-size: 42px;
+    }
+    .email-section-content {
+        padding: 40px;
+    }
+    .email-title {
+        width: 100%;
+        max-width: 660px;
+        font-size: 32px;
+        margin: 20px auto 10px auto;
+        padding-right: 0;
+    }
+    .signup-email-section {
+        width: 100%;
+        padding: 0;
+        margin: auto;
+    }
+    .break-tag {
+        display: none;
+    }
+}
+
+@media (min-width: 0px) and (max-width: 1125px) {
+    .intro-nick h2 {
+        font-size: 36px;
+    }
+    .intro-community {
+        display: block;
+    }
+    .image-panel {
+        width: 100%;
+    }
+    .hero-section {
+        width: 100%;
+    }
+    #hero-section {
+        margin-bottom: 60px;
+    }
+    #hero-section .h1-nick,
+    #hero-section .h2-nick {
+        display: none;
+    }
+    #hero-section-before {
+        display: block;
+    }
+    #button-group {
+        margin-top: 40px;
+    }
+    #hero-section-before {
+        display: block;
+        margin: 0px auto;
+    }
+    .intro-top-margin {
+        margin-top: 25px;
+    }
+    .intro-bottom-margin {
+        margin-bottom: 0px;
+    }
+    .jobs h1,
+    .banner h1 {
+        font-size: 36px;
+        padding: 115px 45px 45px;
+    }
+    .static-center {
+        font-size: 36px;
+        padding: 145px 10px 0;
+    }
+}
+
+@media (min-width: 850px) and (max-width: 1199px) {
+    .single-card__content .partner-name {
+        font-size: 14px;
+    }
+    .single-card__content .partner-job-title {
+        font-size: 12px;
+        padding-top: 3px;
+    }
+}
+
+@media (min-width: 0px) and (max-width: 1025px) {
+    .faq-divider {
+        padding: 0;
+    }
+    .carousel-content {
+        width: 100%;
+    }
+    .waitlist-section {
+        width: 100%;
+        justify-content: center;
+    }
+    .android-page.signup-email-section {
+        width: 100%;
+    }
+    .h1-nick {
+        font-size: 42px;
+        letter-spacing: -0.5px;
+    }
+    .trademark--h1 {
+        font-size: 16px;
+        position: absolute;
+        transform: translateX(-4px) translateY(4px);
+    }
+    .intro-nick {
+        padding: 118px 0 118px 50px;
+    }
+    .intro-section-nick {
+        display: flex;
+        flex-direction: column;
+    }
+    .jobs-mission-panel,
+    .white-section-nick {
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+    }
+    .color-section-nick {
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+    }
+    #how-it-works {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .hero-img-nick {
+        right: auto !important;
+        width: auto;
+        margin-left: 10vw;
+    }
+    .social-media-nick {
+        margin-top: 30px;
+    }
+    .img-categories-nick {
+        margin-top: 20px;
+        margin-right: 0 !important;
+    }
+    #card-list {
+        justify-content: center;
+    }
+    .not-partner {
+        max-width: 1300px !important;
+        min-height: 275px !important;
+        border-radius: 8px !important;
+        display: flex !important;
+        margin-bottom: 30px !important;
+        justify-content: center !important;
+        width: auto !important;
+        justify-content: flex-start;
+    }
+    .not-partner>.partner-img-nick {
+        margin: 0 !important;
+        border-radius: 8px 0 0 8px;
+        box-shadow: none;
+    }
+    .not-partner-body {
+        padding: 20px !important;
+        display: flex !important;
+        flex-direction: column !important;
+        box-shadow: none !important;
+    }
+    .card-list-row-1,
+    .card-list-row-2 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        width: auto;
+    }
+    .second-image {
+        margin-top: 0 !important;
+    }
+    .card-list-row-1 {
+        margin-bottom: 0;
+    }
+    #card-list {
+        margin-top: 0;
+    }
+    .jobs h1,
+    .banner h1 {
+        padding: 104px 10px 34px;
+    }
+    /* home page */
+    .image-panel {
+        display: block;
+    }
+    .intro-community .image-group .double-image {
+        width: 140px;
+    }
+    .gradient-border {
+        margin-top: 60px;
+        margin-bottom: 60px;
+    }
+    .tutor-description {
+        color: #fff;
+        padding: 15px 10px 10px;
+    }
+    .tutors-carousel .tutor-description {
+        color: var(--second-text-color);
+    }
+    .app-section-logo,
+    .app-section-phone {
+        width: 100%;
+    }
+    .get-app-section .company-section {
+        display: block;
+    }
+    .app-section-logo {
+        margin-top: 50px;
+    }
+    .app-section-phone {
+        margin-top: 30px;
+    }
+    .get-app-section .tag-description {
+        margin-bottom: 20px;
+    }
+    .tag-extra {
+        margin-top: 20px;
+        margin-bottom: 30px;
+    }
+    .get-app-section .subscribe-btn-wrapper.mobile {
+        margin-bottom: 40px;
+    }
+    /* CAREER PAGE */
+    .mission-content {
+        padding: 0 0 35px 0;
+    }
+    .mission-icon-wrapper {
+        margin: 35px auto 20px;
+    }
+    .mission-icon-wrapper img {
+        width: 325px;
+        height: auto;
+        border-radius: 0;
+    }
+    #contact-css .legal-section {
+        width: 100%;
+    }
+    /* how it works */
+    .grid-section {
+        display: block;
+    }
+    .title-section {
+        margin-top: 50px;
+        padding-left: 20px;
+    }
+    .how-it-works .title-section {
+        padding-left: 0;
+    }
+    .how-it-works .description {
+        margin-bottom: 30px;
+    }
+    .section-item {
+        width: 100%;
+        padding: 20px 0;
+    }
+    .how-it-works .section-item {
+        width: 380px;
+        padding: 20px;
+        margin: auto;
+    }
+    .carousel-item {
+        margin: 0;
+    }
+    .mobile-carousel-content .carousel-item {
+        width: 100%;
+        margin: 0 10px;
+        background-color: var(--main-background-color);
+    }
+    .header-profile-jobtitle {
+        margin-right: 5px;
+    }
+    .item-card {
+        width: 60%;
+    }
+    .learn-more-section {
+        display: none;
+    }
+    .mission-content {
+        padding: 0px 40px 40px;
+    }
+    .carousel-part {
+        margin-bottom: 20px;
+        padding: 20px 0px;
+    }
+    .learner-section-nick {
+        justify-content: center;
+    }
+    .item-card,
+    .example-div-nick {
+        width: 100%;
+        max-width: 380px;
+        margin: 0 auto;
+    }
+    .item-card {
+        margin-top: -20px;
+    }
+    /* LEADERSHIP PAGE (TESTING)*/
+    .member__name {
+        font-size: 15px;
+    }
+    .member__title {
+        font-size: 12px;
+    }
+    /* FAQ page */
+    .faq-content {
+        padding: 0 40px;
+    }
+    .faq-item {
+        width: 100%;
+    }
+    /* CATEGORY PAGE */
+    .mobile-carousel-content {
+        max-width: 500px;
+    }
+    .category-content .carousel-item {
+        margin: 0;
+    }
+    .category-content {
+        width: 100%;
+    }
+    .good-company {
+        padding: 0px;
+    }
+    .category-content-item .content-item__title.mobile {
+        display: block;
+        margin-left: 10px;
+    }
+    /* Waitlist page */
+    .waitlist-logo {
+        display: none;
+    }
+    .waitlist-logo.mobile {
+        display: flex;
+        margin-right: 0;
+        justify-content: center;
+    }
+    .android-page .signup-email-box {
+        margin-top: -54px;
+        z-index: 10;
+        position: relative;
+    }
+    .android-page .subscribe-btn-wrapper {
+        display: none;
+    }
+    .android-page .subscribe-btn-wrapper.mobile {
+        display: block;
+        width: 100%;
+        padding: 20px 0;
+    }
+    .android-page .signup-email-content {
+        padding: 20px;
+    }
+    .android-page .custom-singup-input {
+        width: 100%;
+    }
+    .android-page .signup-input,
+    .android-page .signup-input:focus {
+        font-size: 18px;
+        line-height: 1.21;
+        letter-spacing: .4px;
+    }
+    .android-page .signup-label {
+        font-size: 12px;
+        font-weight: 700;
+        line-height: 1.17;
+        letter-spacing: .3px;
+    }
+    .double-image .right-button-wrapper {
+        left: auto;
+        right: 15px;
+    }
+    .double-image .left-button-wrapper {
+        left: 15px;
+        right: auto;
+    }
+    .double-image-title {
+        text-align: left;
+    }
+    .double-image-title.right {
+        text-align: right;
+    }
+    a.right-button img {
+        transform: rotate(180deg);
+    }
+    a.right-button .left-button {
+        transform: rotate(0deg)
+    }
+    .whyqt-item {
+        flex-wrap: wrap;
+        margin-bottom: 0;
+    }
+    .whyqt-item.even {
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .whyqt-desc-section {
+        width: 670px;
+        margin: 30px auto;
+    }
+    .whyqt-image-section,
+    .whyqt-image-section.left {
+        margin: auto;
+    }
+    .whyqt-item.even .whyqt-desc-section {
+        display: none;
+    }
+    .whyqt-item.even .whyqt-desc-section.mobile {
+        display: block;
+        margin: 30px auto;
+    }
+    .whyqt-image-section {
+        margin: 0 auto;
+        text-align: center;
+    }
+    .wrapper {
+        margin-top: 30px;
+    }
+    .whyqt-category img {
+        padding-right: 30px;
+    }
+    .whyqt-begin__content {
+        padding-left: 30px;
+    }
+    .faq-title-text {
+        font-size: 36px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 950px) {
+    .white {
+        margin-right: 72px;
+    }
+    .navbar-link {
+        margin-right: 0;
+    }
+}
+
+@media (min-width: 0px) and (max-width: 950px) {
+    .getapp-wrapper {
+        display: none !important;
+    }
+    .navbar-links>.navbar-link {
+        display: none;
+    }
+    .footer-section-nick>a {
+        font-size: 16px;
+    }
+}
+
+@media (min-width: 0px) and (max-width: 849px) {
+    .footer-section-nick>a {
+        font-size: 15px;
+    }
+    .single-card__content .partner-name {
+        font-size: 12px;
+    }
+    .single-card__content .partner-job-title {
+        font-size: 10px;
+    }
+    .email-section-content {
+        display: block;
+    }
+    .signup-email-section {
+        width: 100%;
+        padding: 0;
+    }
+}
+
+@media (min-width: 0px) and (max-width: 800px) {
+    .email-wrapper {
+        padding-bottom: 40px;
+    }
+    .footer-nick {
+        padding: 40px 40px;
+    }
+    .footer-section-nick>a {
+        font-size: 17px;
+    }
+    .footer-section-panel {
+        margin: auto;
+        padding: 10px 0;
+        width: unset;
+        flex-wrap: nowrap;
+    }
+    .footer-section-panel:first-child {
+        margin: auto;
+    }
+    .footer-section-panel:last-child {
+        margin: auto;
+    }
+    .footer-section-panel .icon-wrapper {
+        display: block;
+        margin-right: 10px;
+    }
+    .footer-section-panel .footer-section-nick {
+        padding: 5px;
+    }
+    .footer-section-container-nick {
+        display: block;
+    }
+    .footer-section-nick {
+        margin-right: 0;
+        padding: 10px 0;
+    }
+    .social-media-nick {
+        margin: unset;
+        margin-top: 30px;
+        margin-bottom: 50px;
+        text-align: center;
+    }
+    .copyright-text {
+        align-self: center;
+    }
+    .partner-social-media-nick {
+        margin: 20px 0 0;
+    }
+    .contact-header {
+        padding-top: 100px;
+    }
+    .not-partner {
+        max-height: none;
+        margin-bottom: 50px !important;
+    }
+    .header-links-nick>.footer-section-nick {
+        margin-right: 80px;
+    }
+    .top-menu.main.mobile-open {
+        display: flex;
+        justify-content: space-between;
+    }
+    .not-partner-body {
+        transform: none !important;
+    }
+    .second-image>.not-partner-body {
+        transform: none !important;
+    }
+    .second-image>.not-partner-body:after,
+    .not-partner-body:after {
+        top: 0 !important;
+        right: 0 !important;
+        left: 50% !important;
+        border: solid transparent !important;
+        content: " " !important;
+        height: 0 !important;
+        width: 0 !important;
+        position: absolute !important;
+        pointer-events: none !important;
+        border-color: rgba(255, 255, 255, 0) !important;
+        border-bottom-color: #FFF !important;
+        border-width: 30px !important;
+        margin-left: -30px !important;
+        margin-top: -60px;
+    }
+    .not-partner>.partner-img-nick {
+        border-radius: 8px 8px 0 0;
+    }
+    .partner-section-nick,
+    .partner-body-nick {
+        flex-direction: column !important;
+        max-width: 400px;
+    }
+    .partner-body-nick {
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+        padding-top: 0px !important;
+    }
+    .partner-title-nick {
+        margin-top: 20px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 850px) {
+    .member__name {
+        font-size: 13px;
+    }
+    .member__title {
+        font-size: 13px;
+    }
+}
+
+@media (min-width: 0px) and (max-width: 899px) {
+    .category-content-item .single-item {
+        width: calc(33% - 20px);
+    }
+    /* FOOTER PAGE */
+    .footer-social-nick.desktop {
+        display: block;
+        padding-top: 0;
+        margin-top: 0;
+        border: none;
+    }
+    .footer-social-nick .partner-social-media-nick {
+        margin: 0 auto 35px auto;
+        border-top: 1px solid var(--second-background-color);
+        border-bottom: 1px solid var(--second-background-color);
+        border-radius: 0;
+    }
+    .footer-social-nick .partner-social-media-item {
+        padding: 5px 20px;
+    }
+    .partner-social-media-nick img {
+        width: 17px;
+        height: 17px;
+    }
+    .footer-social-nick .partner-social-media-item:first-child {
+        padding-left: 0;
+    }
+    .footer-social-nick .partner-social-media-item:last-child {
+        padding-right: 0;
+    }
+    .social-media-nick.web {
+        margin-top: 0px;
+        margin-bottom: 25px;
+    }
+    .footer-social-nick.mobile {
+        display: flex;
+    }
+    .footer-social-nick.mobile .social-media-nick {
+        display: block;
+        margin: unset;
+        margin-bottom: 50px;
+    }
+    .flex-item-4 {
+        margin-bottom: 20px;
+        justify-content: center;
+        text-align: center;
+    }
+}
+
+@media (min-width: 0px) and (max-width: 850px) {
+    .category-navbar .navbar-content-item.title {
+        font-size: 20px;
+        font-weight: 900;
+        line-height: 1.2;
+        letter-spacing: .5px;
+        color: var(--white);
+        margin-left: 80px;
+        min-width: 200px;
+    }
+    .category-content {
+        width: 100%;
+        margin-top: 363px;
+        margin-bottom: 0px;
+    }
+    .category-navbar-content {
+        justify-content: flex-start;
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+    /* Category pages */
+    .category-navbar .hidden-navbar-logo {
+        display: block;
+        width: 90px;
+        margin-left: 0
+    }
+    .category-navbar .hidden-navbar-logo.scrolled {
+        width: 0;
+    }
+    .category-navbar .navbar-logo {
+        position: absolute;
+        margin-top: -9px;
+        width: 70px;
+        height: 70px;
+        padding: 16px;
+    }
+    .scrolled .category-navbar .navbar-logo {
+        margin-top: -9px;
+        width: 70px;
+        height: 70px;
+    }
+    .scrolled .category-navbar .navbar-logo img,
+    .category-navbar .navbar-logo.scrolled img {
+        width: 30px;
+        height: 30px;
+        transition: 0.4s;
+        padding: 0;
+        margin: auto;
+    }
+    .category-navbar__content {
+        padding: 6px 0;
+        margin-left: 40px;
+    }
+    .category-navbar .navbar-logo.scrolled {
+        position: relative;
+        margin-top: 0;
+        transition: 0.4s;
+        width: 60px;
+        height: 60px;
+        padding: 14px;
+    }
+    .category-navbar .navbar-logo.scrolled img {
+        display: block;
+        width: 30px;
+        height: 30px;
+        padding: 0;
+        transition: 0.4s;
+    }
+    .category-navbar-content {
+        margin: 0;
+    }
+    .category-navbar__buttons {
+        display: none;
+    }
+    .footer-category-link {
+        display: flex;
+    }
+    .footer-category-link .category-navbar__buttons {
+        display: block;
+    }
+}
+
+@media (min-width: 0px) and (max-width: 768px) {
+    .banner__left {
+        width: 0;
+    }
+    .banner__right {
+        width: 100%;
+    }
+    .banner__footer .appstore-badge {
+        margin-right: auto;
+    }
+    .banner__left img {
+        display: none;
+    }
+    .banner-badge {
+        display: none;
+    }
+    .banner-badge.mobile {
+        width: 320px;
+        display: block;
+        margin: auto auto 50px;
+    }
+    .banner-text {
+        margin: -35px 20px auto;
+    }
+    .intro-banner {
+        display: block;
+    }
+    .intro-description {
+        display: block;
+    }
+    .intro-nick {
+        padding: 58px 50px;
+    }
+    .intro-nick h2 {
+        font-size: 28px;
+    }
+    .intro-nick span {
+        font-size: 12px;
+    }
+    .intro-nick a span {
+        width: 120px;
+    }
+    .intro-section-nick {
+        width: 100%;
+    }
+    .intro-description {
+        width: 100%;
+        display: flex;
+    }
+    .intro-nick {
+        padding: 20px 0;
+        margin: auto 20px;
+    }
+    .intro-description__item {
+        padding: 20px 0;
+        width: 50%;
+        min-height: 170px;
+    }
+    .scrolled .category-content-item:first-child {
+        margin-top: 20px;
+    }
+    .scrolled .category-content {
+        margin: 278px auto 0px;
+    }
+    .item-card__description {
+        font-size: 14px;
+    }
+    .containPage .sub-title {
+        padding-top: 0;
+    }
+    .jobs h1,
+    .banner h1 {
+        font-size: 28px;
+    }
+    .static-center .static-header {
+        font-size: 28px;
+    }
+    .legal-body {
+        padding: 85px 10px;
+    }
+    .teamlist-selector {
+        grid-template-columns: repeat(2, 1fr);
+        grid-gap: 10px;
+    }
+    .grid-section h3:first-child,
+    .leadership__exec h3:first-child {
+        margin-top: 110px;
+    }
+    .column-1 {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .signup-email-section {
+        padding: 0;
+        width: 100%;
+    }
+    .single-card {
+        width: 60%;
+        margin: 0 auto;
+    }
+    .partners-section .single-card {
+        width: 100%;
+    }
+    #our-mission {
+        margin-top: 25px;
+    }
+    /* -------------- HOME COMMUNITY ------------*/
+    .image-group-wrapper.big-screen {
+        display: none;
+    }
+    #mobile-screen {
+        display: block;
+    }
+    #how-it-works .h1-nick:first-child {
+        margin-top: 30px;
+    }
+    /* --------------- CAREER PAGE --------------*/
+    .sub-header {
+        margin-top: 55px;
+    }
+    .mission-icon-wrapper img {
+        width: 325px;
+        height: auto;
+    }
+    .team__member {
+        border-radius: 0;
+    }
+    .member__name {
+        font-size: 16px;
+    }
+    .member__title {
+        font-size: 14px;
+    }
+    .category-content {
+        width: 100%;
+        margin: 363px auto 75px;
+    }
+    .footer-category-link {
+        display: flex;
+    }
+    .footer-category-link .category-navbar__buttons {
+        display: block;
+    }
+    .partners-section {
+        width: unset;
+    }
+    .android-page .waitlist-signup {
+        padding: 0px;
+    }
+    .flex-item-4 {
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+    }
+    .title-section,
+    .carousel-part .h1-nick,
+    .carousel-section .h1-nick {
+        margin-top: 30px;
+        margin-bottom: 30px;
+        padding-left: 0;
+    }
+    .category-content-item .content-item__title {
+        font-size: 20px;
+        font-weight: 900;
+        line-height: 1.2;
+        letter-spacing: 0.5px;
+        color: var(--white);
+    }
+    .category-content-item .content-item__desc {
+        opacity: 0.8;
+        font-size: 14px;
+        line-height: 1.5;
+        letter-spacing: 0.4px;
+    }
+    .category-content-item .single-item {
+        width: calc(50% - 10px);
+        margin-right: 10px;
+        margin-bottom: 10px;
+        font-size: 12px;
+        font-weight: 500;
+        line-height: 1.17;
+        letter-spacing: 0.3px;
+        text-align: center;
+    }
+    .category-content-item .single-item:nth-child(2n) {
+        margin-right: 0px;
+    }
+    .whyqt-image-section {
+        display: none;
+    }
+    .whyqt-image-tag {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+    .whyqt-begin,
+    .whyqt-category {
+        width: 100%;
+    }
+    .whyqt-category {
+        margin-bottom: 30px;
+    }
+    .whyqt-category img,
+    .whyqt-begin__content {
+        padding: 0 40px;
+    }
+    .whyqt-content__content {
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+    .whyqt-quicktutor {
+        margin-bottom: 30px;
+    }
+    .StepProgress::before {
+        width: 10px;
+        left: 0;
+    }
+    .StepProgress-item::after {
+        left: -52px;
+    }
+    .StepProgress-item::before {
+        left: -47px;
+    }
+    .containPage {
+        width: 100%;
+        padding: 0 10px;
+    }
+    .email-wrapper {
+        padding-top: 40px;
+    }
+    .email-section-content {
+        padding: 40px 40px 30px;
+        margin-top: 15px;
+    }
+    .email-section-content::before {
+        width: 70px;
+        height: 70px;
+        top: 0;
+        margin-top: 20px;
+    }
+    .email-title {
+        font-size: 20px;
+        font-weight: 900;
+        font-style: normal;
+        font-stretch: normal;
+        line-height: 1.2;
+        letter-spacing: 0.5px;
+        text-align: center;
+        margin-bottom: 20px;
+        margin-top: 20px;
+        justify-content: center;
+    }
+    .email-extra {
+        text-align: left;
+    }
+    .faq-title-wrapper {
+        padding: 2vh 20px;
+    }
+    .faq-icon-mask {
+        left: 40px;
+    }
+    .faq-title-text {
+        font-size: 28px;
+    }
+}
+
+@media (min-width: 0px) and (max-width: 650px) {
+    .footter-section-panel {
+        margin-right: 0px;
+    }
+    .inNav>a {
+        font-size: 14px;
+        letter-spacing: -0.5px;
+    }
+    .h1-nick>br {
+        display: block;
+    }
+    .button--handbook {
+        font-size: 13px !important;
+    }
+    .legal-body h1 {
+        font-size: 16px;
+        text-align: left;
+        white-space: nowrap;
+    }
+    .trademark--h1 {
+        font-size: 12px;
+        position: absolute;
+        transform: translateX(-4px) translateY(4px);
+    }
+    .header-links-nick>.footer-section-nick {
+        margin-bottom: 5px;
+    }
+    .mobileMenu {
+        top: 60px;
+    }
+    .top-menu .main .mobile-open {
+        padding: 8px;
+    }
+    .navbar-link {
+        font-size: 15px;
+    }
+    .jobs article {
+        width: 90vw;
+    }
+    .leadership-page {
+        padding: 0 4vw;
+    }
+    .member__title {
+        font-size: 14px;
+    }
+    .h1-nick {
+        font-size: 36px;
+    }
+    .legal-header {
+        font-size: 20px !important;
+    }
+    .legal-subheader {
+        font-size: 18px;
+    }
+    .h2-nick {
+        font-size: 20px;
+    }
+    .shop-product-title {
+        text-align: center;
+    }
+    .intro-section-nick {
+        align-items: center !important;
+    }
+    .leadership-page h1,
+    .intro-section-nick>.h2-nick,
+    .intro-section-nick h1 {
+        text-align: center !important;
+    }
+    .logo {
+        width: 160px;
+    }
+    .trademark--logo {
+        font-size: 12px;
+        right: -10px;
+    }
+    .hero-img-nick--job {
+        max-width: 90vw !important;
+        margin-top: 25px;
+    }
+    .accordian-header {
+        font-size: 26px;
+        letter-spacing: -0.5px;
+        max-width: 80%;
+    }
+    .header-links-nick {
+        margin-bottom: 0;
+    }
+    .footer-section-nick {
+        margin-bottom: 10px;
+    }
+    .header-social-media>h3,
+    .header-app-section>h3,
+    div#top-menu>div.footer-section-nick>h3.nick,
+    #top-menu>div.header-links-nick.flex-nick>div>h3 {
+        line-height: 16px;
+        font-size: 16px !important;
+        margin-top: 0 !important;
+    }
+    .header-app-section {
+        margin-bottom: 8px;
+    }
+    .header-app-section>h3,
+    .header-social-media>h3 {
+        margin-bottom: 6px;
+    }
+    #top-menu>div.header-links-nick.flex-nick>div>a {
+        font-size: 14px;
+    }
+    .not-partner>.partner-img-nick {
+        min-height: 315px;
+        max-height: 94vw;
+    }
+    .partner-instagram-icon-nick {
+        margin-right: 0;
+    }
+    .partner-name-nick {
+        margin-top: 20px;
+    }
+    .partner-name-nick,
+    .partner-title-nick,
+    .partner-social-media-nick,
+    .partner-description {
+        align-self: auto !important;
+    }
+    .col-3.left.mobile-col-12.productItem.vinyl.everything.old-global-css {
+        margin-bottom: 25px;
+    }
+    .partner-img-nick {
+        margin-left: 0;
+        min-width: 0;
+    }
+    #button-group {
+        display: block;
+    }
+    #button-group div {
+        margin: 0 auto;
+    }
+    #button-group div:nth-child(2) {
+        margin: 10px auto;
+    }
+    strong.legal-subheader {
+        font-size: 26px;
+    }
+    .containPage strong.legal-subheader {
+        font-size: 16px;
+    }
+    .image-group-wrapper {
+        display: block;
+    }
+    .intro-community .image-group:nth-child(1) {
+        margin-bottom: 0px;
+    }
+    .member {
+        padding: 0px;
+    }
+    .item-card {
+        width: 100%;
+    }
+}
+
+@media (hover: none) {
+    /* behaviour for touch browsers */
+    .accordian-header-line.activeclose .accordian-header {
+        color: #fff;
+    }
+    .accordian-header-line.activeclose .arrow-icon-hover,
+    .accordian-header-line.activeclose .arrow-icon-close {
+        display: none;
+    }
+    .accordian-header-line.activeclose .arrow-icon-open {
+        display: block;
+    }
+    .accordian-header-line.activeopen .accordian-header {
+        color: #6462c9;
+    }
+    .accordian-header-line.activeopen .arrow-icon-hover,
+    .accordian-header-line.activeopen .arrow-icon-open {
+        display: none;
+    }
+    .accordian-header-line.activeopen .arrow-icon-close {
+        display: block;
+    }
+}
+
+@media (min-width: 0px) and (max-width: 575px) {
+    .hidden--mobile {
+        display: none;
+    }
+    .get-phone-logo {
+        width: 100%;
+    }
+    .get-phone-logo img {
+        width: 100%;
+    }
+    .sidemenu .download-app img.googlestore-button-nick {
+        width: auto;
+    }
+    .legal-body h1:first-child {
+        white-space: normal;
+        font-size: 22px;
+        font-weight: 500;
+        letter-spacing: 1.2px;
+    }
+    .legal-body strong {
+        font-weight: 600;
+        font-size: 16px;
+    }
+    .legal-body li,
+    .legal-body p,
+    .legal-body p a,
+    .legal-section p,
+    .legal-section p a {
+        font-size: 16px;
+        font-weight: 100;
+    }
+    .get-app-section {
+        display: none;
+    }
+    .signup-email-box {
+        width: 100%;
+        margin: 0 auto;
+        ;
+    }
+    .home .signup-email-content {
+        min-width: unset;
+    }
+    .android-page .signup-email-box {
+        margin-top: -54px;
+    }
+    .home .signup-email-box {
+        max-width: unset;
+    }
+    .custom-singup-input {
+        width: 100%;
+    }
+    .subscribe-btn-wrapper {
+        width: 100%;
+        padding: 0;
+    }
+    .subscribe-btn {
+        width: 50%;
+        margin: 0 auto;
+    }
+    .newNavbar {
+        height: 53px;
+        background-color: var(--main-background-color);
+    }
+    .inNav {
+        position: absolute;
+        display: inline;
+    }
+    .open-menu .inNav {
+        display: flex;
+        right: 0;
+    }
+    .body.open-menu {
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+    }
+    .webview {
+        width: 100%;
+        height: 100%;
+        overflow-y: auto;
+        transition: 0s;
+    }
+    .category-body .open .newNavbar {
+        background-color: var(--main-background-color);
+    }
+    .category-content-item .single-item__name {
+        font-size: 10px;
+        padding: 12px 0;
+    }
+    .logo {
+        width: 160px;
+    }
+    .sidemenu .sidemenu-item {
+        padding: 10px 25px;
+    }
+    .member {
+        padding: 0px;
+    }
+    .legal-body {
+        padding: 35px 10px;
+    }
+    .example-div-nick {
+        width: 100%;
+        max-width: 380px;
+    }
+    .single-card {
+        width: 80%;
+    }
+    .partners-section .single-card {
+        width: 100%;
+    }
+    .single-card__content .partner-name {
+        font-size: 18px;
+    }
+    .single-card__content .partner-job-title {
+        font-size: 14px;
+    }
+    .single-card__content .partner-detail-header {
+        font-size: 17px;
+    }
+    .intro-nick h2 {
+        font-size: 20px;
+    }
+    .team__member {
+        padding: 15px;
+    }
+    .leadership {
+        padding: 10px;
+    }
+    .static-center {
+        padding: 55px 0 0 0;
+    }
+    .jobs .careers-title {
+        padding: 115px 0 20px;
+        margin: auto 0;
+    }
+    .jobs .patner-content {
+        margin-bottom: 60px;
+    }
+    .jobs .careers-desc {
+        margin-left: 0;
+        padding-left: 0;
+    }
+    .item-card {
+        padding: 20px;
+    }
+    .tutor-description {
+        font-family: Lato;
+        font-size: 14px;
+        font-weight: normal;
+        font-style: normal;
+        font-stretch: normal;
+        line-height: 1.5;
+        letter-spacing: 0.4px;
+    }
+    .logo {
+        width: 160px;
+        margin-top: 1px;
+        position: relative;
+        max-height: 70px;
+    }
+    .accordian-section {
+        padding: 0 25px;
+    }
+    .faq-content .accordian-section {
+        padding: 0;
+    }
+    .faq-content .accordian h3 {
+        font-size: 18px;
+    }
+    .faq-content .activeopen .accordian-text {
+        margin: 0;
+    }
+    .accordian-text {
+        font-weight: 500;
+    }
+    .carousel-part .h1-nick {
+        margin-top: 10px;
+        margin-bottom: 30px;
+        padding: 0 20px;
+    }
+    .half-subitem {
+        padding: 20px;
+        margin: 10px 0;
+    }
+    .accordian h3 {
+        font-size: 18px;
+    }
+    /* FAQ page */
+    .faq-title-wrapper {
+        margin-top: 100px;
+    }
+    .faq-container {
+        padding-top: 75px;
+        padding-bottom: 60px;
+    }
+    .faq-search {
+        height: 51px;
+        border-radius: 5px;
+        box-shadow: 0 2px 2px 0 rgba(27, 27, 38, 0.5);
+        background-color: #2c2c3a;
+        font-size: 17px;
+        font-weight: 600;
+        line-height: 1.24;
+        letter-spacing: 0.4px;
+    }
+    .category-content {
+        width: 100%;
+        margin-bottom: 25px;
+    }
+    .category-content .carousel-item {
+        margin: 0 10px;
+    }
+    .mobile-carousel-content {
+        max-width: unset;
+    }
+    .footer-social-nick.mobile .partner-social-media-nick img {
+        width: 13px;
+        height: 13px;
+    }
+    .footer-social-nick .appstore-button-nick {
+        width: unset;
+        height: 45px;
+    }
+    /* You are in a good company section */
+    .good-company {
+        margin-bottom: 0;
+    }
+    .good-company .company-section {
+        display: block;
+    }
+    .good-company .company-section__item {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .good-company .company-section__item:first-child {
+        margin-right: 0;
+    }
+    .good-company-title {
+        margin: 45px auto 20px;
+        font-size: 20px;
+        font-weight: 900;
+        font-style: normal;
+        font-stretch: normal;
+        line-height: 1.2;
+        letter-spacing: 0.5px;
+        text-align: center;
+    }
+    .good-company .company-logo img {
+        width: 100%;
+        height: auto;
+        object-fit: unset;
+    }
+    .good-company .company-title {
+        margin: 20px auto 15px;
+        font-size: 17px;
+        font-weight: 900;
+        font-style: normal;
+        font-stretch: normal;
+        line-height: 1.24;
+        letter-spacing: 0.4px;
+    }
+    .good-company .company-desc {
+        font-size: 14px;
+        font-weight: normal;
+        font-style: normal;
+        font-stretch: normal;
+        line-height: 1.5;
+        letter-spacing: 0.4px;
+    }
+    .good-company .company-link a {
+        font-size: 14px;
+        font-weight: 900;
+        letter-spacing: 0.4px;
+    }
+    .email-wrapper {
+        display: block;
+    }
+    .signup-email-content {
+        padding: 20px;
+    }
+    .android-page .subscribe-btn-wrapper {
+        display: none;
+        margin-top: 10px;
+    }
+    .subscribe-btn-wrapper {
+        display: none;
+    }
+    .subscribe-btn-wrapper.mobile {
+        display: block;
+    }
+    .get-app-section .subscribe-btn-wrapper,
+    .get-app-section .custom-singup-input {
+        width: 100%;
+    }
+    .subscribe-btn-wrapper.mobile .subscribe-btn {
+        width: 100%;
+        margin: 20px auto 0px;
+    }
+    .android-page .subscribe-btn-wrapper.mobile .subscribe-btn {
+        margin-top: 0;
+    }
+    .mission-section {
+        margin: 0;
+    }
+    .jobs-mission-panel {
+        padding: 0;
+    }
+    .mission-content {
+        padding: 0 20px 20px 20px;
+    }
+    .mission-icon-wrapper img {
+        width: 300px;
+        border-radius: 5px 5px 0 0;
+    }
+    .half-subitem {
+        margin: 10px auto;
+    }
+    .signup-label {
+        font-family: Lato;
+        font-size: 12px;
+        font-weight: bold;
+        font-style: normal;
+        font-stretch: normal;
+        line-height: 1.17;
+        letter-spacing: 0.3px;
+    }
+    .signup-input {
+        font-size: 14px;
+        line-height: 1.21;
+        letter-spacing: 0.4px;
+    }
+    .signup-input:focus {
+        font-size: 14px;
+        line-height: 1.21;
+        letter-spacing: 0.4px;
+    }
+    .signup-input::placeholder {
+        color: #fff;
+        font-family: Lato;
+        font-size: 14px;
+        font-weight: normal;
+        font-style: normal;
+        font-stretch: normal;
+        line-height: 1.21;
+        letter-spacing: 0.4px;
+    }
+    .category-content {
+        margin-top: 220px;
+        padding: 0 20px;
+    }
+    .scrolled .category-content {
+        margin: 168px auto 0px;
+    }
+    .trademark {
+        top: -10px;
+    }
+    .category-navbar-content {
+        padding: 0 20px;
+    }
+    .category-content .tutors-review .header-profile-jobtitle {
+        margin-left: auto;
+    }
+    #overview .h1-nick:first-child,
+    #how-it-works .h1-nick,
+    .learner-section-nick .h1-nick,
+    .carousel-section .h1-nick,
+    .carousel-part .h1-nick,
+    .title-section .title {
+        font-size: 28px;
+    }
+    .title-section .description {
+        font-size: 20px;
+    }
+    .carousel-section .h1-nick {
+        width: 100%;
+        padding-left: 10px;
+    }
+    .hero-section .h1-nick {
+        font-size: 28px;
+        text-align: center;
+    }
+    .section-item {
+        width: 100%;
+        padding: 20px;
+        max-width: 350px;
+        margin: auto;
+    }
+    .how-it-works .section-item {
+        width: 100%;
+        padding: 20px;
+    }
+    .carousel-item {
+        margin: 0 10px;
+    }
+    .waitlist-wrapper {
+        display: flex;
+        padding: 100px 20px 50px;
+    }
+    .tag-name {
+        font-size: 24px;
+    }
+    .faq-content .accordian .arrow-icon {
+        width: 16px;
+        height: 16px;
+    }
+    .faq-content .accordian .arrow-icon.arrow-icon-close {
+        width: 14px;
+        height: 14px;
+    }
+    .faq-content .artlist_content {
+        margin-top: 0;
+    }
+    .faq-content .handbook {
+        margin-bottom: 20px;
+    }
+    .md-screen {
+        padding: 0 20px;
+    }
+    .whyqt-image-section {
+        width: 100%;
+    }
+    .wrapper {
+        padding-left: 10px;
+        margin-top: 30px;
+    }
+    .whyqt-quicktutor {
+        margin-top: 30px;
+    }
+    .header-title {
+        font-size: 28px;
+    }
+    .md-description {
+        font-weight: 500;
+    }
+    .mobile-carousel-content .carousel-item {
+        margin: 5px;
+    }
+    .faq-content {
+        padding: 0 20px;
+    }
+    .faq-content .handbook-title {
+        font-size: 24px;
+    }
+    .header-description,
+    .md-description {
+        font-size: 14px;
+    }
+    .bbb-logo {
+        margin-right: 10px;
+    }
+    .whyqt-content__header {
+        padding-bottom: 35px;
+        padding-top: 0;
+    }
+    .whyqt-content__content {
+        padding-top: 35px;
+    }
+    .speech-bubble {
+        min-height: 165px;
+    }
+    .category-content-item .single-item {
+        width: calc(50% - 5px);
+        margin-right: 5px;
+        margin-bottom: 5px;
+    }
+    .category-content-item .single-item:nth-child(2n) {
+        margin-right: 0;
+    }
+    .category-content-item .single-item__image {
+        min-width: initial;
+    }
+    .handbook {
+        margin-bottom: 50px;
+    }
+    .home-applist-wrapper {
+        bottom: 15px;
+    }
+    .whyqt {
+        margin-top: 80px;
+    }
+    .tag-description {
+        margin-top: 10px;
+        margin-bottom: 20px;
+    }
+    .header-learn .purple-divider,
+    .header-tutor .purple-divider {
+        margin-top: 10px;
+    }
+    .header-learn .purple-divider.second,
+    .header-tutor .purple-divider.second {
+        margin-top: 50px;
+    }
+    .star-group {
+        margin-top: 10px;
+    }
+    .waitlist-google-badge img {
+        width: 187px;
+    }
+}
+
+@media (min-width: 0px) and (max-width: 450px) {
+    .jobs h1,
+    .banner h1 {
+        padding: 94px 6% 24px;
+    }
+    .image-panel {
+        display: block;
+    }
+    .carousel-item__header {
+        display: block;
+    }
+    /* -------------- home page ------------------*/
+    .carousel-section {
+        padding: 20px;
+    }
+    .carousel-part .carousel-section {
+        padding: 10px 0;
+    }
+    .whyqt-category img,
+    .whyqt-begin__content {
+        padding: 0 10px;
+    }
+}
+
+@media (min-width: 0px) and (max-width: 400px) {
+    .team__member {
+        padding: 10px 10px 15px;
+    }
+    .footer-section-nick>a {
+        font-size: 12px;
+    }
+    .signup-email-box {
+        width: 100%;
+    }
+    .signup-email-content {
+        width: 100%;
+        padding: 20px;
+        min-width: unset;
+    }
+    .android-page .signup-email-content {
+        min-width: unset;
+    }
+    .android-page .waitlist-signup {
+        padding: 0;
+    }
+    .intro-nick h2 {
+        font-size: 24px;
+    }
+    .intro-nick a span {
+        width: auto;
+        font-size: 10px;
+        padding: 10px;
+    }
+    .intro-nick span img {
+        height: 8px;
+    }
+    .learner-section-nick {
+        padding: 10px;
+    }
+    .tag-description {
+        font-size: 14px;
+    }
+    .accordian h3 {
+        font-size: 18px;
+    }
+    .member__name {
+        font-size: 15px;
+    }
+    .member__title {
+        font-size: 13px;
+    }
+    .jobs .patner-content {
+        padding: 0 20px;
+    }
+    .header-profile {
+        margin-top: 0;
+    }
+    .header-profile__name {
+        font-size: 10px;
+        line-height: 1.21;
+    }
+    .tutor-rating,
+    .header-profile__name span:last-child {
+        font-size: 10px;
+    }
+    .tutor-rating {
+        line-height: 0.65;
+    }
+    .header-profile__birth {
+        font-size: 12px;
+        margin-top: 6px;
+    }
+    .carousel-item .star-group img {
+        width: 10px;
+        height: 10px;
+        margin-top: 0;
+    }
+    .tutor-description {
+        padding: 15px 10px 10px;
+    }
+    .category-navbar__content {
+        margin-left: 0;
+    }
+    .category-navbar-content.scrolled {
+        margin-left: 10px;
+    }
+    .banner-text {
+        font-size: 28px;
+    }
+}
+
+@media (min-width: 0px) and (max-width: 360px) {
+    .sidemenu .download-app img,
+    .sidemenu .download-app img.googlestore-button-nick {
+        width: 150px;
+    }
+    .mobile-carousel-content .carousel-item {
+        background-color: #15151d;
+    }
+    .accordian-header {
+        font-size: 23px;
+        letter-spacing: -0.5px;
+        max-width: 75%;
+    }
+    .shopping-cart-icon {
+        display: none;
+    }
+    .footer-nick {
+        padding: 40px 20px;
+    }
+    #how-it-works {
+        align-items: left;
+    }
+    .grey-text-nick {
+        width: auto;
+    }
+    .intro-nick a span img {
+        height: 6px;
+    }
+    .intro-nick h2 {
+        font-size: 20px;
+    }
+    #button-group .link-button {
+        width: auto;
+        height: auto;
+    }
+    #contact-css {
+        padding: 50px 0;
+        padding-top: 0;
+        margin-top: 50px;
+    }
+    #contact-css .legal-subheader {
+        font-size: 14px;
+    }
+    #contact-css .legal-section p,
+    #contact-css .legal-section p a {
+        font-size: 12px;
+        word-wrap: break-word;
+    }
+    /* ------------------ home ------------*/
+    .example-div-nick,
+    .single-card {
+        width: 100%;
+    }
+    .intro-description__item {
+        padding: 0;
+    }
+    .home-applist-wrapper a:first-child {
+        margin-right: 15px;
+    }
+    .home-applist-wrapper .appstore-button-nick {
+        width: 125px;
+        height: 47px;
+    }
+    /* -------------------- LEARNER PAGE ----------- */
+    .example-img-nick {
+        width: 80px;
+        height: 80px;
+        margin: auto;
+    }
+    .h1-nick {
+        font-size: 20px;
+    }
+    .accordian ul li {
+        padding: 10px;
+    }
+    .accordian h3 {
+        font-size: 18px;
+    }
+    .artlist_content {
+        padding: 10px;
+    }
+    .jobs-mission-panel {
+        padding: 0px;
+    }
+    .half-subitem {
+        padding: 20px;
+    }
+    .accordian h3 {
+        font-size: 16px;
+    }
+    .faq-content .accordian h3 {
+        font-size: 16px;
+    }
+    .faq-content .accordian-text {
+        font-size: 14px;
+        margin: 0;
+    }
+    .member__name {
+        font-size: 13px;
+    }
+    .member__title {
+        font-size: 11px;
+    }
+    /* category page */
+    .category-navbar-content {
+        padding: 5px 20px;
+    }
+    .category-content {
+        padding: 0 20px;
+    }
+    .header-profile-seperator {
+        padding: 0 5px;
+    }
+    .section-item {
+        padding: 10px;
+    }
+    #how-it-works .h1-nick,
+    .carousel-section .h1-nick {
+        padding-left: 0;
+    }
+    .md-screen {
+        padding: 0 20px;
+    }
+    .whyqt-content__header {
+        padding: 70px 10px 35px;
+    }
+    .StepProgress strong {
+        line-height: 1;
+    }
+}
+
+@media (min-width: 301px) and (max-width: 326px) {
+    .whyqt-image-section {
+        width: 290px;
+        min-height: 182px;
+    }
+    .intro-nick a span {
+        width: auto;
+        font-size: 8px;
+    }
+    .community-item__name {
+        padding: 0 5px;
+    }
+    .member__name,
+    .member__title {
+        font-size: 8px;
+    }
+    .header-profile-jobtitle {
+        margin: auto 0 auto auto;
+    }
+    .footer-social-nick .partner-social-media-item {
+        padding: 5px 15px;
+    }
+    .banner-badge.mobile {
+        width: 80%;
+    }
+}
+
+@media (min-width: 0px) and (max-width: 319px) {
+    .sidemenu .sidemenu-item.download-app-item {
+        padding: 10px;
+    }
+}
+
+@media (min-width: 0px) and (max-width: 300px) {
+    .inNav {
+        display: none !important;
+    }
+    .grid-section h3:first-child,
+    .leadership__exec h3:first-child {
+        font-size: 2rem;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    .title-section .description {
+        font-size: 16px;
+    }
+    .item-card__title {
+        font-size: 16px;
+    }
+    .item-card__description {
+        font-size: 12px;
+    }
+    /*-------------- sing up -------------*/
+    .tag-name {
+        font-size: 24px;
+    }
+    .tag-description {
+        font-size: 14px;
+    }
+    .signup-input::placeholder {
+        font-size: 16px;
+    }
+    .signup-label {
+        font-size: 14px;
+    }
+    .subscribe-btn-wrapper {
+        width: 100%;
+    }
+    .subscribe-btn {
+        width: 100%;
+    }
+    .intro-description {
+        display: block;
+    }
+    .intro-description__item {
+        width: 100%;
+        height: auto;
+    }
+    /* home page */
+    .jobs .learner-section-nick,
+    .header-learn .learner-section-nick,
+    .header-tutor .learner-section-nick,
+    .home .learner-section-nick {
+        padding: 0;
+    }
+    .home-applist-wrapper {
+        flex-wrap: wrap;
+    }
+    .home-applist-wrapper a:first-child {
+        margin-right: 0;
+    }
+    .section-item {
+        padding: 10px 0;
+    }
+    .example-div-item {
+        flex-grow: 0;
+    }
+    .accordian h3 {
+        font-size: 16px;
+    }
+    .faq-content .accordian h3 {
+        font-size: 16px;
+    }
+    .faq-content .accordian-text {
+        font-size: 14px;
+        margin: 0;
+    }
+    .carousel-item {
+        margin: 0;
+    }
+    /*------ Learner Page ---------*/
+    .jobs .white-section-nick {
+        padding: 0;
+    }
+    /*------ FOOTER PAGE ----------*/
+    .partner-social-media-nick .margin-right-15-nick {
+        padding: 10px 0;
+    }
+    #how-it-works,
+    #overview {
+        padding: 20px;
+    }
+    .logo {
+        width: 130px;
+    }
+    .good-company {
+        padding: 10px;
+    }
+    .email-title {
+        font-size: 16px;
+    }
+    .home .carousel-item__header .flex-wrap {
+        display: block;
+    }
+    .home .header-image {
+        margin-bottom: 15px;
+    }
+    #overview .h1-nick:first-child,
+    #how-it-works .h1-nick,
+    .learner-section-nick .h1-nick,
+    .carousel-section .h1-nick,
+    .carousel-part .h1-nick {
+        font-size: 24px;
+    }
+    .hero-section .h1-nick {
+        font-size: 24px;
+        text-align: center;
+    }
+    .title-section .description {
+        font-size: 18px;
+        font-weight: 500;
+        font-style: normal;
+        font-stretch: normal;
+        line-height: 1.17;
+        letter-spacing: 0.3px;
+    }
+    .handbook-title,
+    .title-section .title {
+        font-size: 24px;
+        font-weight: 900;
+        font-style: normal;
+        font-stretch: normal;
+        line-height: 1.2;
+        letter-spacing: 0.5px;
+    }
+    .footer-social-nick .store-logo-wrapper {
+        display: block;
+    }
+}
+
+@media (min-width: 0px) and (max-width: 275px) {
+    .single-card__content .partner-name {
+        font-size: 14px;
+    }
+    .single-card__content .partner-job-title {
+        font-size: 12px;
+    }
+}
+
+@media (min-width: 0px) and (max-width: 224px) {
+    .single-card__content .partner-name {
+        font-size: 12px;
+    }
+    .single-card__content .partner-job-title {
+        font-size: 10px;
+    }
+    .email-title {
+        font-size: 14px;
+    }
+}
+
+@media (min-width: 0px) and (max-width: 200px) {
+    .email-title {
+        font-size: 12px;
+    }
+    .logo {
+        width: 80px;
+    }
+    .banner h1,
+    .jobs h1 {
+        font-size: 18px;
+    }
+    .example-img-nick {
+        width: 50px;
+        height: auto;
+    }
+    .grey-text-nick {
+        font-size: x-small;
+    }
+    .example-header-nick.h2-nick {
+        font-size: small;
+    }
+    strong.legal-subheader {
+        font-size: 18px;
+    }
+    .containPage strong.legal-subheader {
+        font-size: 16px;
+    }
+    .intro-community .image-group .community-image {
+        width: 80px;
+        height: 64px;
+    }
+    .intro-community .image-group .double-image {
+        width: 80px;
+    }
+    .community-icon-wrapper {
+        display: none;
+    }
+    .sub-header,
+    .carousel-section .h1-nick,
+    .carousel-part .h1-nick,
+    .hero-section .h1-nick {
+        font-size: 20px;
+    }
+    .carousel-section .h1-nick,
+    .carousel-part .h1-nick {
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+    .hero-section .add-subheader-here {
+        font-size: 12px;
+    }
+    .intro-community .image-group .community-name span {
+        padding-left: 0;
+        font-size: 12px;
+    }
+    .double-image-title {
+        padding-left: 10px;
+        padding-right: 10px;
+        font-size: 14px;
+    }
+    .body-nick .appstore-button-nick {
+        width: 80px;
+        height: auto;
+    }
+    /*----------- home -------------*/
+    .accordian h3 {
+        font-size: 18px;
+    }
+    .accordian-text {
+        font-size: 12px;
+    }
+    /* -------------- LEARNER-------------- */
+    .how-it-works {
+        padding: 10px;
+    }
+    .item-card {
+        padding: 10px;
+    }
+    .member__name,
+    .member__title {
+        font-size: 8px;
+    }
+    /* --------------- FOOTER ------------- */
+    .footer-section-panel {
+        display: block;
+    }
+    /* --------------- CAREER PAGE -------- */
+    .subitem-title {
+        font-size: 16px;
+    }
+    .subitem-description {
+        font-size: 12px;
+    }
+    #how-it-works,
+    #overview {
+        padding: 10px;
+    }
+}

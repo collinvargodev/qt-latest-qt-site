@@ -1,0 +1,29 @@
+.aboveTheFoldSection {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: right;
+  padding: 2vh 11vw;
+  min-height: 500px;
+}
+
+@media (max-width: 768px) {
+  .aboveTheFoldSection {
+    padding: 0;
+  }
+}
+
+.learnBackground {
+  background: linear-gradient( rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.5) ), url("../../assets/qt-cdn/backgrounds/learner-background.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  opacity: 0.8;
+}
+
+.tutorBackground {
+  background: linear-gradient( rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.5) ), url("../../assets/qt-cdn/backgrounds/tutor-background.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+}

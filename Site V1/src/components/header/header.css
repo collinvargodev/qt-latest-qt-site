@@ -1,0 +1,43 @@
+.black {
+  background-color: black !important;
+}
+
+.newNavbar {
+  position: fixed;
+  top:      0;
+  z-index:  50;
+
+  height:     105px;
+  max-height: 105px;
+  width:      100vw;
+  max-width:  100vw;
+  padding:    20px 3vw;
+
+  box-sizing: border-box;
+  -webkit-transition: 300ms ease;
+  transition: 300ms ease;
+
+  /* box-shadow: 5px 1px 13px #00000033; */
+
+  display:         flex;
+  flex-direction:  row;
+  align-items:     center;
+  align-content:   center;
+  justify-content: space-between;
+
+  color: #FFFFFF;
+}
+
+.isScrolled {
+  background-color: rgba(27,27,38,.95);
+}
+
+.heartColor {
+  color: #6462c9;
+}
+
+.menuIcon {
+  width: 13px;
+  height: 13px;
+  margin: auto;
+}

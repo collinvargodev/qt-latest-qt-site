@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="100px" height="100px" viewBox="0 0 100 100" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 49.3 (51167) - http://www.bohemiancoding.com/sketch -->
+    <title>online-or-in-person-learner-page</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <polygon id="path-1" points="0.0004 0.22 98.78 0.22 98.78 98.9997 0.0004 98.9997"></polygon>
+        <linearGradient x1="50%" y1="-39.1890724%" x2="50%" y2="90.2713808%" id="linearGradient-3">
+            <stop stop-color="#D6F2FD" offset="0%"></stop>
+            <stop stop-color="#ADE1F9" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="-163.951942%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#61ECE7" offset="0%"></stop>
+            <stop stop-color="#32D4CA" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="-47.1386879%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#61ECE7" offset="0%"></stop>
+            <stop stop-color="#32D4CA" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#D6F2FD" offset="0%"></stop>
+            <stop stop-color="#ADE1F9" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="-97.0915279%" x2="50%" y2="28.0189418%" id="linearGradient-7">
+            <stop stop-color="#D6F2FD" offset="0%"></stop>
+            <stop stop-color="#ADE1F9" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-8">
+            <stop stop-color="#08CFFF" offset="0%"></stop>
+            <stop stop-color="#03A2FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-9">
+            <stop stop-color="#CE1EDB" offset="0%"></stop>
+            <stop stop-color="#A00DB5" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="online-or-in-person-learner-page" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Page-1" transform="translate(1.000000, 0.000000)">
+            <g id="Group-3" transform="translate(0.000000, 0.780300)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <g id="Clip-2"></g>
+                <path d="M0.0004,49.6097 C0.0004,76.8877 22.1124,98.9997 49.3904,98.9997 C76.6674,98.9997 98.7804,76.8877 98.7804,49.6097 C98.7804,22.3327 76.6674,0.2197 49.3904,0.2197 C22.1124,0.2197 0.0004,22.3327 0.0004,49.6097" id="Fill-1" fill="url(#linearGradient-3)" mask="url(#mask-2)"></path>
+            </g>
+            <polygon id="Fill-4" fill="#FFFFFF" points="16.874 80.7103 83.907 80.7103 83.907 25.2563 16.874 25.2563"></polygon>
+            <polygon id="Fill-6" fill="url(#linearGradient-4)" points="23.042 32.0103 27.498 32.0103 27.498 19.2143 23.042 19.2143"></polygon>
+            <polygon id="Fill-7" fill="#10BFA6" points="23.043 32.0103 24.737 32.0103 24.737 19.2143 23.043 19.2143"></polygon>
+            <polygon id="Fill-8" fill="url(#linearGradient-5)" points="73.476 32.0103 77.932 32.0103 77.932 19.2143 73.476 19.2143"></polygon>
+            <polygon id="Fill-9" fill="#10BFA6" points="76.238 32.0103 77.932 32.0103 77.932 19.2143 76.238 19.2143"></polygon>
+            <polygon id="Fill-10" fill="url(#linearGradient-6)" points="23.042 46.2173 32.972 46.2173 32.972 36.2873 23.042 36.2873"></polygon>
+            <polygon id="Fill-11" fill="#ADE1F9" points="37.864 46.2173 47.795 46.2173 47.795 36.2873 37.864 36.2873"></polygon>
+            <polygon id="Fill-12" fill="url(#linearGradient-6)" points="52.688 46.2173 62.618 46.2173 62.618 36.2873 52.688 36.2873"></polygon>
+            <polygon id="Fill-13" fill="url(#linearGradient-6)" points="67.511 46.2173 77.441 46.2173 77.441 36.2873 67.511 36.2873"></polygon>
+            <polygon id="Fill-14" fill="url(#linearGradient-6)" points="23.042 60.4253 32.972 60.4253 32.972 50.4953 23.042 50.4953"></polygon>
+            <polygon id="Fill-15" fill="url(#linearGradient-6)" points="37.864 60.4253 47.795 60.4253 47.795 50.4953 37.864 50.4953"></polygon>
+            <polygon id="Fill-16" fill="url(#linearGradient-6)" points="52.688 60.4253 62.618 60.4253 62.618 50.4953 52.688 50.4953"></polygon>
+            <polygon id="Fill-17" fill="url(#linearGradient-6)" points="67.511 60.4253 77.441 60.4253 77.441 50.4953 67.511 50.4953"></polygon>
+            <polygon id="Fill-18" fill="url(#linearGradient-7)" points="23.042 74.8753 32.972 74.8753 32.972 64.9453 23.042 64.9453"></polygon>
+            <polygon id="Fill-19" fill="url(#linearGradient-6)" points="37.864 74.8753 47.795 74.8753 47.795 64.9453 37.864 64.9453"></polygon>
+            <polygon id="Fill-20" fill="url(#linearGradient-6)" points="52.688 74.8753 62.618 74.8753 62.618 64.9453 52.688 64.9453"></polygon>
+            <polygon id="Fill-21" fill="#ADE1F9" points="67.511 74.8753 77.441 74.8753 77.441 64.9453 67.511 64.9453"></polygon>
+            <path d="M34.8588,41.3094 C34.8588,45.6804 38.4028,49.2244 42.7738,49.2244 C47.1448,49.2244 50.6878,45.6804 50.6878,41.3094 C50.6878,36.9384 47.1448,33.3944 42.7738,33.3944 C38.4028,33.3944 34.8588,36.9384 34.8588,41.3094" id="Fill-22" fill="url(#linearGradient-8)"></path>
+            <path d="M41.352,44.4359 C41.341,44.4359 41.331,44.4359 41.319,44.4349 C41.182,44.4259 41.054,44.3599 40.966,44.2539 L38.558,41.3339 L39.33,40.6979 L41.4,43.2079 L46.653,38.3169 L47.334,39.0489 L41.693,44.3019 C41.6,44.3879 41.478,44.4359 41.352,44.4359" id="Fill-23" fill="#FFFFFF"></path>
+            <path d="M65.0102,70.4608 C65.0102,74.8318 68.5542,78.3748 72.9252,78.3748 C77.2952,78.3748 80.8392,74.8318 80.8392,70.4608 C80.8392,66.0898 77.2952,62.5458 72.9252,62.5458 C68.5542,62.5458 65.0102,66.0898 65.0102,70.4608" id="Fill-24" fill="url(#linearGradient-8)"></path>
+            <path d="M71.5034,73.5868 C71.4924,73.5868 71.4824,73.5868 71.4704,73.5858 C71.3334,73.5768 71.2054,73.5108 71.1174,73.4048 L68.7094,70.4858 L69.4814,69.8488 L71.5514,72.3588 L76.8044,67.4688 L77.4854,68.1998 L71.8444,73.4528 C71.7514,73.5388 71.6294,73.5868 71.5034,73.5868" id="Fill-25" fill="#FFFFFF"></path>
+            <path d="M44.808,85.5047 C44.808,85.5047 48.03,67.4007 33.932,56.1357 C33.932,56.1357 25.272,48.6937 19.029,50.9057 C19.029,50.9057 29.3,53.9237 27.689,73.0327 C27.689,73.0327 28.092,64.9867 19.834,62.7747 C19.834,62.7747 23.258,68.6077 18.223,75.4467 C16.419,77.8987 14.829,81.1787 13.717,84.5987 C22.704,93.9507 35.329,99.7797 49.324,99.7797 C49.83,99.7797 50.331,99.7567 50.834,99.7417 C52.205,97.2377 56.277,87.6457 46.62,75.2457 C46.62,75.2457 47.224,82.2867 44.808,85.5047" id="Fill-26" fill="url(#linearGradient-9)"></path>
+            <path d="M24.6537,93.1385 C26.3297,94.1155 28.0657,94.9995 29.8597,95.7775 C28.3517,90.2835 27.1057,80.4465 33.1447,70.7005 C33.1447,70.7005 21.9157,79.9175 24.6537,93.1385" id="Fill-27" fill="#D00FF2"></path>
+        </g>
+    </g>
+</svg>

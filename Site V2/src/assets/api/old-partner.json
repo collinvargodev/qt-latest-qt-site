@@ -1,0 +1,193 @@
+{
+	"records": [{
+		"id": "recd6Stu4jMFKFJJi",
+		"fields": {
+			"Name": "Eric Dunn",
+			"About": "Sports. Dunn & Drew. Planet Dunn. Social media platforms enabled Eric Dunn to gain a massive following and build a career by making people laugh. Eric Dunn initially acquired an enormous audience from the app: Vine, but now spends his days as an entrepreneur, comedian, spokesperson, actor, and social media personality.",
+			"Attachments": [{
+				"id": "attYmPaw1HH852enN",
+				"url": "/assets/qt-cdn/partners/web-dunn.png",
+				"filename": "eric-dunn.jpg",
+				"size": 45807,
+				"type": "image/jpeg",
+				"thumbnails": {
+					"small": {
+						"url": "https://dl.airtable.com/gQ5R1UeQjiAcNEmlvdSk_small_eric-dunn.jpg",
+						"width": 74,
+						"height": 36
+					},
+					"large": {
+						"url": "https://dl.airtable.com/0kZyIRTdRReSoYMeO2gQ_large_eric-dunn.jpg",
+						"width": 1045,
+						"height": 512
+					},
+					"full": {
+						"url": "https://dl.airtable.com/zsbOXsxQC5NTTaRYgl0w_full_eric-dunn.jpg",
+						"width": 1070,
+						"height": 524
+					}
+				}
+			}],
+			"tagline": "Learn to Laugh",
+			"title": "Sports. Dunn & Drew",
+			"fb_link": "https://www.facebook.com/ericvdunn/",
+			"ig_link": "https://www.instagram.com/ericvdunn_/",
+			"tw_link": "https://twitter.com/ericvdunn",
+			"side": ["left"],
+			"order": 1
+		},
+		"createdTime": "2018-04-18T09:00:24.000Z"
+	}, {
+		"id": "recv2JeYror4qgj0M",
+		"fields": {
+			"Name": "Jake Vedder",
+			"About": "Family. Snowboarding. Michigan. His passion for snowboarding began at five years old — which quickly evolved into a love for the sport and racing. Jake has competed on Olympic stages and is currently on the US Snowboarding Team.",
+			"Attachments": [{
+				"id": "attAFrk6CRtunYWp2",
+				"url": "/assets/qt-cdn/partners/web-vedder.png",
+				"filename": "Jake Vedder Pic.png",
+				"size": 452666,
+				"type": "image/png",
+				"thumbnails": {
+					"small": {
+						"url": "https://dl.airtable.com/6zZdtaTOTEG8wBzmNFW5_small_Jake%20Vedder%20Pic.png",
+						"width": 74,
+						"height": 36
+					},
+					"large": {
+						"url": "https://dl.airtable.com/9YhETfFRMiLUQEooKsMQ_large_Jake%20Vedder%20Pic.png",
+						"width": 1045,
+						"height": 512
+					},
+					"full": {
+						"url": "https://dl.airtable.com/9rHQHAggT7CNetIEDfSz_full_Jake%20Vedder%20Pic.png",
+						"width": 1070,
+						"height": 524
+					}
+				}
+			}],
+			"tagline": "Learn to Live",
+			"title": "US Snowoboard Team",
+			"fb_link": "https://www.facebook.com/JakeVedderSBX/",
+			"ig_link": " https://www.instagram.com/jake_vedder/",
+			"tw_link": "https://twitter.com/jakevedder",
+			"side": ["right"],
+			"order": 2
+		},
+		"createdTime": "2018-04-18T09:00:24.000Z"
+	}, {
+		"id": "recLn9EZ2x4eiiaSK",
+		"fields": {
+			"tw_link": " https://twitter.com/randamma",
+			"Name": "Randa Markos",
+			"tagline": "Learn to Conquer",
+			"title": "Pharmacy Technician. UFC Fighter",
+			"About": "Canadian. Pharmacy Technician. UFC Fighter. Randa is an Iraqi-born Canadian mixed martial artist who competes in the Strawweight division of the ultimate fighting championship. As of 2018, she is #11 in the official UFC Strawweight rankings. Her passion for MMA began about ten years ago when she couldn’t continue wrestling. Her ultimate dream was to be in the UFC & now her dream is to be UFC champion.",
+			"fb_link": "https://www.facebook.com/randamma/",
+			"ig_link": "https://www.instagram.com/randamarkos/",
+			"Attachments": [{
+				"id": "attOMVkhBI2E6ZRpa",
+				"url": "/assets/qt-cdn/partners/web-markos.png",
+				"filename": "partner-ron.jpg",
+				"size": 346224,
+				"type": "image/jpeg",
+				"thumbnails": {
+					"small": {
+						"url": "https://dl.airtable.com/wALBv6YXSManCtsKCjpq_small_partner-ron.jpg",
+						"width": 74,
+						"height": 36
+					},
+					"large": {
+						"url": "https://dl.airtable.com/NjyNmhZgR8yDJHEdODO0_large_partner-ron.jpg",
+						"width": 1046,
+						"height": 512
+					},
+					"full": {
+						"url": "https://dl.airtable.com/2aZdlVSCSpWOSY54ZBHF_full_partner-ron.jpg",
+						"width": 1046,
+						"height": 512
+					}
+				}
+			}],
+			"side": ["left"],
+			"order": 3
+		},
+		"createdTime": "2018-07-10T18:11:20.516Z"
+	}, {
+		"id": "recXJRQA9GDzPV5vS",
+		"fields": {
+			"Name": "Pack Your Back",
+			"About": "Pack Your Back is a nonprofit organization that was started in a dorm room in Calkins Hall at Central Michigan University. A few students at CMU who decided that they wanted to be hands-on and be proactive in helping the younger generation succeed. With that, Pack Your Back was born.",
+			"Attachments": [{
+				"id": "attuOtOuzTCG9z8c9",
+				"url": "/assets/qt-cdn/partners/web-backpack.png",
+				"filename": "backyourback.jpg",
+				"size": 149229,
+				"type": "image/jpeg",
+				"thumbnails": {
+					"small": {
+						"url": "https://dl.airtable.com/20nTmRIVTWypkQZXuE4r_small_backyourback.jpg",
+						"width": 74,
+						"height": 36
+					},
+					"large": {
+						"url": "https://dl.airtable.com/ACtGnqIzQAGV1s8aGRCr_large_backyourback.jpg",
+						"width": 1045,
+						"height": 512
+					},
+					"full": {
+						"url": "https://dl.airtable.com/N96O4pDHSTeWpPtAUiKS_full_backyourback.jpg",
+						"width": 1070,
+						"height": 524
+					}
+				}
+			}],
+			"tagline": "Learn to Give",
+			"title": "",
+			"fb_link": "https://www.facebook.com/PackYourBack/",
+			"ig_link": " https://www.instagram.com/packyourbackmi/",
+			"tw_link": "https://twitter.com/PackYourBack",
+			"side": ["left"],
+			"order": 4
+		},
+		"createdTime": "2018-04-18T09:00:24.000Z"
+	}, {
+		"id": "recXJRQA9GDzPV5FC",
+		"fields": {
+			"Name": "Cody Stamann",
+			"About": "Detroit. GVSU. UFC Fighter. Cody Stamann is an American mixed martial artist and currently competing in the Bantamweight division of the UFC. Cody’s MMA origins derive from Wrestling at Sparta High School in Sparta, Michigan and Grand Valley State University. Currently, 3-1 in the UFC, Cody’s ultimate goal is to bring a UFC title to Detroit.",
+			"Attachments": [{
+				"id": "attuOtOuzTCG9z8cf",
+				"url": "/assets/qt-cdn/partners/web-stamann.png",
+				"filename": "backyourback.jpg",
+				"size": 149229,
+				"type": "image/jpeg",
+				"thumbnails": {
+					"small": {
+						"url": "https://dl.airtable.com/20nTmRIVTWypkQZXuE4r_small_backyourback.jpg",
+						"width": 74,
+						"height": 36
+					},
+					"large": {
+						"url": "https://dl.airtable.com/ACtGnqIzQAGV1s8aGRCr_large_backyourback.jpg",
+						"width": 1045,
+						"height": 512
+					},
+					"full": {
+						"url": "https://dl.airtable.com/N96O4pDHSTeWpPtAUiKS_full_backyourback.jpg",
+						"width": 1070,
+						"height": 524
+					}
+				}
+			}],
+			"tagline": "Learn to Win",
+			"title": "UFC Fighter",
+			"fb_link": "https://www.facebook.com/CodyStamannMMA/",
+			"ig_link": "https://twitter.com/codystamann",
+			"tw_link": "https://www.instagram.com/CodyStamann/",
+			"side": ["left"],
+			"order": 5
+		},
+		"createdTime": "2018-04-18T09:00:24.000Z"
+	}]
+}

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40px" height="40px" viewBox="0 0 40 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.2 (67145) - http://www.bohemiancoding.com/sketch -->
+    <title>Search@1x</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <path d="M27.7155346,30.0006127 C24.6879029,32.5077576 20.9167997,33.8719531 16.9360156,33.8719531 C12.4122656,33.8719531 8.15921875,32.1102344 4.96046875,28.9114844 C1.76164062,25.7127344 0,21.4597656 0,16.9359375 C0,12.4121875 1.76164062,8.15921875 4.96046875,4.96046875 C8.15921875,1.76164062 12.4121875,0 16.9360156,0 C21.4598437,0 25.7127344,1.76164062 28.9115625,4.96046875 C32.1103125,8.15921875 33.8719531,12.4121875 33.8720312,16.9359375 C33.8720312,20.9168199 32.5078154,24.6879579 30.0006349,27.7155487 L39.5267969,37.2416406 C40.1577344,37.8726563 40.1577344,38.8957031 39.5267969,39.5267188 C39.2113281,39.8422656 38.7977344,40 38.3842187,40 C37.9707031,40 37.5571094,39.8422656 37.2416406,39.5267188 L27.7155346,30.0006127 Z M16.9359375,30.6403125 C24.4925781,30.6403125 30.6403125,24.4925781 30.6403125,16.9359375 C30.6403125,9.37929687 24.4926563,3.2315625 16.9360156,3.2315625 C9.379375,3.2315625 3.2315625,9.37929687 3.2315625,16.9359375 C3.2315625,24.4925781 9.37929688,30.6403125 16.9359375,30.6403125 Z" id="path-1"></path>
+        <rect id="path-3" x="0" y="0" width="40" height="40"></rect>
+    </defs>
+    <g id="🖥-Website" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Icon" transform="translate(-110.000000, -50.000000)">
+            <g id="Search" transform="translate(110.000000, 50.000000)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <use id="Combined-Shape" fill="#000000" fill-rule="nonzero" xlink:href="#path-1"></use>
+                <g id="Project-/-Upwork-/-Quick-Tutor-/-Violet" mask="url(#mask-2)">
+                    <mask id="mask-4" fill="white">
+                        <use xlink:href="#path-3"></use>
+                    </mask>
+                    <use id="Rectangular" fill="#6462C9" fill-rule="evenodd" xlink:href="#path-3"></use>
+                    <g id="Simple" mask="url(#mask-4)" opacity="0.100000001">
+                        <rect id="Rectangular" x="0" y="0" width="40" height="40"></rect>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,111 @@
+https://stackoverflow.com/questions/7303948/how-to-auto-scroll-to-end-of-div-when-data-is-added
+https://stackoverflow.com/questions/4958081/find-all-elements-with-a-certain-attribute-value-in-jquery
+https://stackoverflow.com/questions/14964035/how-to-export-javascript-array-info-to-csv-on-client-side
+https://stackoverflow.com/questions/18848860/javascript-array-to-csv/18849208#18849208
+
+
+window.setInterval(function() {
+  var elem = document.getElementById('contact-list-container');
+  elem.scrollTop = elem.scrollHeight;
+}, 4000);
+
+1. target all elements with class "_3fFcx _2QXV-"
+
+let rows = $("._3fFcx._2QXV-");
+
+rows.length should equal ~60000
+
+2. .find() in the children an element with attribute:
+
+data-hook="contact-name"
+data-hook="contact-email"
+data-hook="contact-phone"
+data-hook="contact-address"
+data-hook="contact-last-activity"
+
+store those.
+
+let all_contacts = [];
+
+for(var i = 0; i < rows.length; i++) {
+    let name = rows[i].find("*[data-hook='contact-name']").text();
+    
+    let email = rows[i].find("*[data-hook='contact-email']").text();
+
+    let phone = rows[i].find("*[data-hook='contact-phone']").text();
+
+    let address = rows[i].find("*[data-hook='contact-address']").text();
+
+    let activity = rows[i].find("*[data-hook='last-activity-time']").text();
+
+    all_contacts.push([name, email, phone, address, activity]);
+}
+
+let csvContent = "data:text/csv;charset=utf-8,";
+all_contacts.forEach(function(rowArray){
+   let row = rowArray.join(",");
+   csvContent += row + "\r\n";
+});
+
+var encodedUri = encodeURI(csvContent);
+window.open(encodedUri);
+
+
+
+
+--------------------------------------------------------------------------------------
+
+
+Day 3
+
+
+IndexedDB Notes
+
+- Lets you store and retrieve objects that are indexed with a key - more than just strings.
+- Data is retrievable if accessing the same domain.
+- The API is aynchronous. You wait for responses and can't continue on until you get them.
+- Stores data using key value pairs.
+
+Basic Steps
+
+- Open a database.
+- Create an object store in the database.
+	- This defines a structure for the object you want to store.
+	- Specify a key.
+- Conduct transactions.
+- Close transactions.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

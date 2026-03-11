@@ -1,0 +1,170 @@
+$cAccent: #3978EF;
+$cBlack: #121212;
+$cGray: #333;
+$cLightGray: #232323;
+$cPurple: #6462c9;
+.accordion-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    border-radius: 0.4rem;
+    overflow: hidden;
+    font-family: Lato, sans-serif;
+    &__item {
+        margin: 10px auto;
+        border: 1px solid $cLightGray;
+        border-radius: 5px;
+        &+& {
+            border-top: 1px solid $cLightGray;
+        }
+    }
+}
+
+.accordion-item {
+    $self: &;
+    &--opened {
+        #{ $self }__icon {
+            transform: rotate(180deg);
+        }
+        #{ $self }__inner {
+            max-height: 100rem;
+            transition-timing-function: cubic-bezier(0.895, 0.03, 0.685, 0.22);
+            transition-duration: 0.5s;
+            transition-property: max-height;
+        }
+        #{ $self }__content {
+            opacity: 1;
+            transform: translateY(0);
+            transition-delay: 0.2s;
+            transition-timing-function: ease-in-out;
+            transition-duration: 0.2s;
+            transition-property: opacity, transform;
+        }
+        #{ $self }__title {
+            color: $cPurple;
+        }
+    }
+    &__line {
+        $self: &;
+        display: block;
+        padding: 0.8rem 1.2rem;
+        display: flex;
+        align-items: center;
+        z-index: 2;
+        position: relative;
+        border-bottom: 1px solid $cLightGray;
+        &.hover {
+            img {
+                display: none;
+            }
+            img.hover-icon {
+                display: block;
+            }
+            .accordion-item__title {
+                color: $cPurple;
+            }
+        }
+        img {
+            display: block;
+        }
+        .hover-icon {
+            display: none;
+        }
+    }
+    &__title {
+        margin: 0;
+        flex: 1;
+        color: #ffffff;
+        cursor: pointer;
+        text-align: left;
+        font-size: 20px;
+        line-height: 1.24;
+        letter-spacing: .4px;
+        color: #fff;
+    }
+    &__icon {
+        width: 1rem;
+        height: 1rem;
+        transition: transform 0.3s ease-in-out;
+    }
+    &__inner {
+        max-height: 0;
+        overflow: hidden;
+        text-transform: cubic-bezier(0.95, 0.05, 0.795, 0.035);
+        transition-duration: 0.5s;
+        transition-property: max-height;
+        z-index: 1;
+        position: relative;
+    }
+    &__content {
+        opacity: 0;
+        transform: translateY(-1rem);
+        transition-timing-function: linear, ease;
+        transition-duration: 0.1s;
+        transition-property: opacity, transform;
+        transition-delay: 0.5s;
+        padding: 1.2rem;
+        color: #fff;
+    }
+    &__paragraph {
+        margin: 0;
+        font-size: 16px;
+        font-weight: 100;
+        line-height: 1.7;
+        letter-spacing: .4px;
+        color: #fff;
+    }
+    &__subtitle {
+        font-size: 16px;
+        font-weight: 600;
+        margin-bottom: 0;
+        color: #fff;
+    }
+    @media (max-width: 575px) {
+        &__title {
+            font-size: 18px;
+        }
+        &__paragraph {
+            font-weight: 400;
+        }
+    }
+    .accordion-list__item+.accordion-list__item {
+        border: none;
+    }
+}
+
+.faq-accordion {
+    .accordion-list__item,
+    .accordion-item__line,
+    .accordion-list__item+.accordion-list__item {
+        border: none;
+    }
+    .accordion-item__line {
+        padding: 0;
+    }
+    .accordion-item__title {
+        padding: 10px 0;
+        font-weight: 500;
+    }
+    .accordion-item__content {
+        padding: 10px 0px 0px 0px;
+        font-weight: 400;
+    }
+    .accordion-item--opened .accordion-item__icon {
+        transform: none;
+        width: 0.9rem;
+        height: 0.9rem;
+    }
+    .accordion-item__icon {
+        cursor: pointer;
+    }
+    .accordion-item__paragraph {
+        font-weight: 400
+    }
+    @media (max-width: 575px) {
+        .accordion-item__title {
+            padding: 10px 20px 10px 0;
+        }
+    }
+}

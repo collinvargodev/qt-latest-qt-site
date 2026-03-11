@@ -1,0 +1,151 @@
+.imageSlider {
+    display: block;
+    padding-bottom: 150px;
+	justify-content: space-around;
+}
+
+.carouselWrapper {
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    width: 900px;
+}
+
+.singleSlide {
+    margin: auto;
+}
+
+.leftSide {
+    display: flex;
+}
+
+.img {
+    width: 320px;
+    min-width: 320px;
+    margin: auto;
+    height: 607px;
+    display: flex;
+}
+
+.rightSide {
+	width: 50%;
+	display: flex;
+}
+
+.contentWrapper {
+    margin: auto 0;
+    padding-left: 65px;
+    padding-right: 65px;
+}
+
+@media (max-width: 1200px) {
+    .leftSide {
+        width: 100%;
+        display: flex;
+    }
+
+    .rightSide {
+        width: 100%;
+        margin-top: 65px;
+    }
+
+    .contentWrapper {
+        padding-bottom: 100px;
+        border-bottom: 2px solid #2c2c3a;
+    }
+}
+
+.header {
+	font-family: Lato;
+    font-size: 36px;
+    font-weight: 900;
+    font-style: normal;
+    font-stretch: normal;
+    line-height: 1.5;
+    letter-spacing: 0.9px;
+    color: #ffffff
+}
+
+.description {
+	font-family: Lato;
+    font-size: 17px;
+    font-weight: 600;
+    font-style: normal;
+    font-stretch: normal;
+    line-height: 1.24;
+    letter-spacing: 0.4px;
+    color: #2c2c3a;
+    margin-bottom: 134px;
+}
+
+.downloadIcon {
+    margin-bottom: 30px;
+}
+
+.downloadIcon img {
+    width: 40px;
+    height: 40px;
+}
+
+.subHeader {
+	font-family: Lato;
+    font-size: 24px;
+    font-weight: 900;
+    font-style: normal;
+    font-stretch: normal;
+    line-height: normal;
+    letter-spacing: 0.6px;
+    color: #6462c9;
+    padding: 10px 0;
+}
+
+.subDescription {
+	font-family: Lato;
+    font-size: 17px;
+    font-weight: 600;
+    font-style: normal;
+    font-stretch: normal;
+    line-height: 1.5;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+}
+
+.carouselDots {
+    width: 160px;
+    display: flex;
+    margin: 20px auto auto auto;
+    padding: 0;
+}
+
+@media (max-width: 300px) {
+    .carouselDots {
+        width: 130px;
+        justify-content: center;
+    }
+}
+
+.imgWrapper {
+    width: calc(100% - 100px);
+}
+
+.singleDot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin: 10px auto;
+    text-decoration: none;
+    list-style: none;
+    border: 1px solid #1b1b26;
+}
+
+@media (max-width: 200px) {
+    .singleDot {
+        width: 10px;
+        height: 10px;
+    }
+}
+
+.active {
+    background: #1b1b26;
+}
+
